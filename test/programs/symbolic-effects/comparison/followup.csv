@@ -1,0 +1,19 @@
+case,cpu_limit,unwind,verdict,cpu_s,wall_s,detail,sha256
+03_incdec,180,5,TRUE,165.32,165.6,,d194562246afe55fe52833e9997b7fee5a8cb8e2d861147e561993e901acb60e
+char_generic_nvram_nvram_unlocked_ioctl_write_nvram,60,64,BOUND,3.06,3.295,[write_nvram.unwind.0] line 6740 unwinding assertion loop 0: FAILURE,e477555710806f589e2df4355d107ec5094f895ba0eeca2a28a6fd25b09e9340
+char_generic_nvram_read_nvram_nvram_unlocked_ioctl,60,64,BOUND,2.96,3.258,[read_nvram.unwind.0] line 6723 unwinding assertion loop 0: FAILURE,3cf9a63e6b69549a73ec0cdf90051f21ab19a39a485979f4709a706d3ba6e298
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_configure,60,64,BOUND,0.92,1.136,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,df7fa7eec95bab47c67f862bd954f827760c4ea9c6beb00b6e78ec0a93177a68
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_current,60,64,BOUND,1.17,1.549,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,d3a3e55f3cfe34a05ba47029f7efb8c2dd052f2d00ba096c047292206c1d271f
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_get,60,64,BOUND,1.09,1.288,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,212b62cf626083e30cc95736f06fff6a745df8bac0aff3a662639c1834405615
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_set,60,64,BOUND,1.34,1.756,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,5058ef86dbe5e6eee2491c0b20004f4848bfe54ca6f87e0f9567c403d9445685
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_current,60,64,BOUND,1.0,1.162,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,e79bcf24f8556091898335f12543e50ef47099568f3b9f19c71ab0b336b54793
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_get,60,64,BOUND,0.94,1.307,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,6e4fde62b7556080f75da203b3bd2d7f9da7850c5eed83f69b49c67d71be5ab4
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_set,60,64,BOUND,0.99,1.098,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,aa133422552de0610837a2deb1a14119423d1ca33548c451c53b250255d01f33
+char_pc8736x_gpio_pc8736x_gpio_current_pc8736x_gpio_get,60,64,BOUND,1.1,1.152,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,238fd17c3adac8612f24cbd75a742fc329bc3c216876180038024ac78a9a7cb3
+char_pc8736x_gpio_pc8736x_gpio_current_pc8736x_gpio_set,60,64,BOUND,1.23,1.33,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,3525eea4a1f6b36d130124e825449a8b102df7499c840f0823cafae46c935168
+char_pc8736x_gpio_pc8736x_gpio_get_pc8736x_gpio_set,60,64,BOUND,1.32,1.382,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,577693e5e78aa1cd5f003fbc02cb38d9aba6331a1e3dd51df72338e88a3da308
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_change,60,64,BOUND,1.53,1.959,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,9f859d492e3e102cf6665a5b6a13c3d10f15033688958e188049291ffe083dbf
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_configure,60,64,BOUND,1.15,1.499,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,7368cc281eef66706c270d7943ff7388b44b30b8d1fe67825c0a517f3fc92958
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_current,60,64,BOUND,1.36,3.098,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,ce11a3b33fafbf37baaea8e2843c9552173edfc0d9ccf7a05cf3f53829d6373a
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_get,60,64,BOUND,1.3,1.613,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,8b4f79bcc680f11f3cbb6f960f060bcdaf2f9c3dfc3a1488ecd1f72719fa2236
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_set,60,64,BOUND,1.23,1.302,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,9e69f898eb2c5da9d63c9cb6f44e743c53081210a9c757325d09776d57c21bb6
