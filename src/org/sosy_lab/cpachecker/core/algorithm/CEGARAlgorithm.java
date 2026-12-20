@@ -242,19 +242,27 @@ public class CEGARAlgorithm
         status = status.update(algorithm.run(reached));
         notifyReachedSetUpdateListeners(reached);
 
+        // Some analyses collect rejected candidates during transfer. They may have exhausted
+        // the waitlist without creating a target, or already validated a real counterexample.
+        boolean pending = mRefiner instanceof Refiner.WithPendingRefinement;
+        if (pending && !((Refiner.WithPendingRefinement) mRefiner).hasPendingRefinement()) {
+          break;
+        }
         if (stats.countRefinements == maxRefinementNum) {
           logger.log(
               Level.WARNING,
               "Aborting analysis because maximum number of refinements "
                   + maxRefinementNum
                   + " used");
-          status = status.withPrecise(false);
+          status = pending ? status.withSound(false) : status.withPrecise(false);
           break;
         }
 
-        if (refinementNecessary(reached, previousLastState)) {
-          // if there is any target state do refinement
+        if (pending || refinementNecessary(reached, previousLastState)) {
           refinementSuccessful = refine(reached);
+          if (pending && !refinementSuccessful) {
+            status = status.withSound(false);
+          }
           refinedInPreviousIteration = true;
           // Note, with special options reached set still contains violated properties
           // i.e (stopAfterError = true) or race conditions analysis
