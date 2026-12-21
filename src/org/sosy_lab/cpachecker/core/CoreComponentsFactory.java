@@ -90,6 +90,12 @@ public class CoreComponentsFactory {
 
   @Option(
       secure = true,
+      name = "algorithm.symbolicThread",
+      description = "Bounded exact thread-modular symbolic execution with effect closure")
+  private boolean useSymbolicThread = false;
+
+  @Option(
+      secure = true,
       name = "disable",
       description = "stop CPAchecker after startup (internal option, not intended for users)")
   private boolean disableAnalysis = false;
@@ -515,7 +521,10 @@ public class CoreComponentsFactory {
       algorithm =
           new RandomTestGeneratorAlgorithm(config, logger, shutdownNotifier, cfa, specification);
     } else {
-      algorithm = CPAAlgorithm.create(cpa, logger, config, shutdownNotifier);
+      algorithm = useSymbolicThread
+          ? new org.sosy_lab.cpachecker.cpa.symbolicthread.SymbolicThreadAlgorithm(
+              cpa, config, logger, shutdownNotifier)
+          : CPAAlgorithm.create(cpa, logger, config, shutdownNotifier);
 
       if (testGoalConverter) {
         algorithm =

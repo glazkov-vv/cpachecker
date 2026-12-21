@@ -1,0 +1,356 @@
+case,group,expected,mode,verdict,cpu_s,wall_s,analysis_s,max_rss_kib,passes,exit_code,detail,sha256
+01b_inc,prepared,TRUE,cbmc,TRUE,1.97,2.021,,64476,,0,,f9d4f732dba94bce31c87ac063f751d2669cf24380dd81c2550acd606b357123
+01b_inc,prepared,TRUE,raw,FALSE,10.0,4.986,0.982,208152,,0,possible loss of soundness,f9d4f732dba94bce31c87ac063f751d2669cf24380dd81c2550acd606b357123
+01b_inc,prepared,TRUE,cons,UNKNOWN,5.92,2.631,0.429,208944,,0,possible loss of soundness,f9d4f732dba94bce31c87ac063f751d2669cf24380dd81c2550acd606b357123
+01b_inc,prepared,TRUE,exact,TRUE,7.03,3.09,0.836,202192,,0,[],f9d4f732dba94bce31c87ac063f751d2669cf24380dd81c2550acd606b357123
+01b_inc,prepared,TRUE,cegar,TRUE,8.85,3.995,1.688,221200,2,0,[],f9d4f732dba94bce31c87ac063f751d2669cf24380dd81c2550acd606b357123
+02_inc_cas,prepared,TRUE,cbmc,TRUE,0.23,0.265,,26192,,0,,34831c9c5b9daf2584897ad81b79db5cfa55db38131537af3132f00f287b44f9
+02_inc_cas,prepared,TRUE,raw,FALSE,10.81,5.767,1.294,217720,,0,possible loss of soundness,34831c9c5b9daf2584897ad81b79db5cfa55db38131537af3132f00f287b44f9
+02_inc_cas,prepared,TRUE,cons,UNKNOWN,5.64,2.377,0.481,208864,,0,possible loss of soundness,34831c9c5b9daf2584897ad81b79db5cfa55db38131537af3132f00f287b44f9
+02_inc_cas,prepared,TRUE,exact,TRUE,11.45,6.589,4.321,240060,,0,[],34831c9c5b9daf2584897ad81b79db5cfa55db38131537af3132f00f287b44f9
+02_inc_cas,prepared,TRUE,cegar,TRUE,18.49,11.118,8.721,266312,2,0,[],34831c9c5b9daf2584897ad81b79db5cfa55db38131537af3132f00f287b44f9
+03_incdec,prepared,TRUE,cbmc,TL,60.77,62.324,,657712,,152,CPU limit,d194562246afe55fe52833e9997b7fee5a8cb8e2d861147e561993e901acb60e
+03_incdec,prepared,TRUE,raw,FALSE,10.95,5.592,1.699,208492,,0,possible loss of soundness,d194562246afe55fe52833e9997b7fee5a8cb8e2d861147e561993e901acb60e
+03_incdec,prepared,TRUE,cons,UNKNOWN,6.41,2.68,0.724,214924,,0,possible loss of soundness,d194562246afe55fe52833e9997b7fee5a8cb8e2d861147e561993e901acb60e
+03_incdec,prepared,TRUE,exact,TRUE,13.28,6.153,3.883,228208,,0,[],d194562246afe55fe52833e9997b7fee5a8cb8e2d861147e561993e901acb60e
+03_incdec,prepared,TRUE,cegar,TRUE,29.73,16.433,13.956,310896,3,0,[],d194562246afe55fe52833e9997b7fee5a8cb8e2d861147e561993e901acb60e
+28_buggy_simple_loop1_vf,prepared,FALSE,cbmc,FALSE,0.25,0.316,,20448,,10,[reach_error.assertion.1] line 13 assertion 0: FAILURE,9dd0cc2ee8455d2ac10439e97b46454be085171bfea2778f5614d4b8eb11accc
+28_buggy_simple_loop1_vf,prepared,FALSE,raw,FALSE,12.03,5.899,1.342,221804,,0,possible loss of soundness,9dd0cc2ee8455d2ac10439e97b46454be085171bfea2778f5614d4b8eb11accc
+28_buggy_simple_loop1_vf,prepared,FALSE,cons,UNKNOWN,6.2,2.68,0.572,217348,,0,possible loss of soundness,9dd0cc2ee8455d2ac10439e97b46454be085171bfea2778f5614d4b8eb11accc
+28_buggy_simple_loop1_vf,prepared,FALSE,exact,FALSE,7.14,3.382,0.973,199756,,0,[],9dd0cc2ee8455d2ac10439e97b46454be085171bfea2778f5614d4b8eb11accc
+28_buggy_simple_loop1_vf,prepared,FALSE,cegar,FALSE,8.2,3.846,1.367,209112,1,0,[],9dd0cc2ee8455d2ac10439e97b46454be085171bfea2778f5614d4b8eb11accc
+29_conditionals_vs,prepared,TRUE,cbmc,TRUE,0.12,0.165,,15588,,0,,62a4789834696ac4f11fbd146df89a48d12549bc8c8a95c7bae4a5a23c079ff1
+29_conditionals_vs,prepared,TRUE,raw,TRUE,10.31,5.467,1.236,203780,,0,possible loss of soundness,62a4789834696ac4f11fbd146df89a48d12549bc8c8a95c7bae4a5a23c079ff1
+29_conditionals_vs,prepared,TRUE,cons,TRUE,6.37,2.582,0.509,226100,,0,possible loss of soundness,62a4789834696ac4f11fbd146df89a48d12549bc8c8a95c7bae4a5a23c079ff1
+29_conditionals_vs,prepared,TRUE,exact,TRUE,12.46,6.699,4.12,229200,,0,[],62a4789834696ac4f11fbd146df89a48d12549bc8c8a95c7bae4a5a23c079ff1
+29_conditionals_vs,prepared,TRUE,cegar,TRUE,6.62,2.929,0.721,205796,1,0,[],62a4789834696ac4f11fbd146df89a48d12549bc8c8a95c7bae4a5a23c079ff1
+31_simple_loop5_vs,prepared,TRUE,cbmc,TRUE,24.07,24.141,,108544,,0,,edf48c7c53cff35b824a8f5b3c9da0ff2c07dd70c26462e8bfd551dd238605af
+31_simple_loop5_vs,prepared,TRUE,raw,FALSE,10.83,5.43,0.927,214764,,0,possible loss of soundness,edf48c7c53cff35b824a8f5b3c9da0ff2c07dd70c26462e8bfd551dd238605af
+31_simple_loop5_vs,prepared,TRUE,cons,UNKNOWN,5.8,2.48,0.441,213212,,0,possible loss of soundness,edf48c7c53cff35b824a8f5b3c9da0ff2c07dd70c26462e8bfd551dd238605af
+31_simple_loop5_vs,prepared,TRUE,exact,TRUE,9.59,4.433,2.246,215728,,0,[],edf48c7c53cff35b824a8f5b3c9da0ff2c07dd70c26462e8bfd551dd238605af
+31_simple_loop5_vs,prepared,TRUE,cegar,TRUE,21.31,10.07,7.63,263184,3,0,[],edf48c7c53cff35b824a8f5b3c9da0ff2c07dd70c26462e8bfd551dd238605af
+45_monabsex1_vs,prepared,TRUE,cbmc,TRUE,0.1,0.165,,15144,,0,,fb32d88f2a1b4a915a41a1ac054ec90777eff2655be7128bd84e3f806c5ff8b4
+45_monabsex1_vs,prepared,TRUE,raw,FALSE,11.0,5.677,0.943,204760,,0,possible loss of soundness,fb32d88f2a1b4a915a41a1ac054ec90777eff2655be7128bd84e3f806c5ff8b4
+45_monabsex1_vs,prepared,TRUE,cons,UNKNOWN,6.54,2.786,0.414,206320,,0,possible loss of soundness,fb32d88f2a1b4a915a41a1ac054ec90777eff2655be7128bd84e3f806c5ff8b4
+45_monabsex1_vs,prepared,TRUE,exact,TRUE,6.5,2.833,0.45,185908,,0,[],fb32d88f2a1b4a915a41a1ac054ec90777eff2655be7128bd84e3f806c5ff8b4
+45_monabsex1_vs,prepared,TRUE,cegar,TRUE,6.28,2.791,0.829,207036,2,0,[],fb32d88f2a1b4a915a41a1ac054ec90777eff2655be7128bd84e3f806c5ff8b4
+46_monabsex2_vs,prepared,TRUE,cbmc,TRUE,0.11,0.165,,14996,,0,,f8b38aca8a27fff0c221cd198d94cf244a5a84b43df04b7c428b08c4750d9bc3
+46_monabsex2_vs,prepared,TRUE,raw,FALSE,11.93,6.907,1.151,210600,,0,possible loss of soundness,f8b38aca8a27fff0c221cd198d94cf244a5a84b43df04b7c428b08c4750d9bc3
+46_monabsex2_vs,prepared,TRUE,cons,UNKNOWN,7.61,3.141,0.652,212736,,0,possible loss of soundness,f8b38aca8a27fff0c221cd198d94cf244a5a84b43df04b7c428b08c4750d9bc3
+46_monabsex2_vs,prepared,TRUE,exact,TRUE,7.88,4.137,1.921,210228,,0,[],f8b38aca8a27fff0c221cd198d94cf244a5a84b43df04b7c428b08c4750d9bc3
+46_monabsex2_vs,prepared,TRUE,cegar,TRUE,14.49,7.742,5.481,264220,3,0,[],f8b38aca8a27fff0c221cd198d94cf244a5a84b43df04b7c428b08c4750d9bc3
+43_NetBSD_sysmon_power_sliced,prepared,TRUE,cbmc,TRUE,43.41,43.448,,429464,,0,,09920d808f20e3ea9ee28c567adf05a89191a8b4df6074234f4086e951bfa8de
+43_NetBSD_sysmon_power_sliced,prepared,TRUE,raw,FALSE,14.56,7.552,2.519,215804,,0,possible loss of soundness,09920d808f20e3ea9ee28c567adf05a89191a8b4df6074234f4086e951bfa8de
+43_NetBSD_sysmon_power_sliced,prepared,TRUE,cons,UNKNOWN,10.28,4.149,1.288,226856,,0,possible loss of soundness,09920d808f20e3ea9ee28c567adf05a89191a8b4df6074234f4086e951bfa8de
+43_NetBSD_sysmon_power_sliced,prepared,TRUE,exact,TL,60.73,52.591,,511020,,152,CPU limit,09920d808f20e3ea9ee28c567adf05a89191a8b4df6074234f4086e951bfa8de
+43_NetBSD_sysmon_power_sliced,prepared,TRUE,cegar,TL,60.61,52.504,,504068,0,152,CPU limit,09920d808f20e3ea9ee28c567adf05a89191a8b4df6074234f4086e951bfa8de
+stateful01-1,prepared,FALSE,cbmc,FALSE,20.33,20.378,,107628,,10,[reach_error.assertion.1] line 12 assertion 0: FAILURE,e569a58b8b3dce6f4da0b08652ffda607951711650031eb936a5807e0f1900ed
+stateful01-1,prepared,FALSE,raw,FALSE,10.92,5.619,0.845,210504,,0,possible loss of soundness,e569a58b8b3dce6f4da0b08652ffda607951711650031eb936a5807e0f1900ed
+stateful01-1,prepared,FALSE,cons,UNKNOWN,8.19,3.443,0.615,207728,,0,possible loss of soundness,e569a58b8b3dce6f4da0b08652ffda607951711650031eb936a5807e0f1900ed
+stateful01-1,prepared,FALSE,exact,FALSE,7.88,3.598,1.482,214076,,0,[],e569a58b8b3dce6f4da0b08652ffda607951711650031eb936a5807e0f1900ed
+stateful01-1,prepared,FALSE,cegar,FALSE,11.22,4.794,2.644,232952,2,0,[],e569a58b8b3dce6f4da0b08652ffda607951711650031eb936a5807e0f1900ed
+stateful01-2,prepared,TRUE,cbmc,TRUE,33.13,33.17,,107868,,0,,80d3dce15cee13fba7237d44bd8758ff30060c5ca61f0e95041d7a6ccaf99e61
+stateful01-2,prepared,TRUE,raw,FALSE,10.28,5.826,0.852,196612,,0,possible loss of soundness,80d3dce15cee13fba7237d44bd8758ff30060c5ca61f0e95041d7a6ccaf99e61
+stateful01-2,prepared,TRUE,cons,UNKNOWN,7.58,3.392,0.406,200540,,0,possible loss of soundness,80d3dce15cee13fba7237d44bd8758ff30060c5ca61f0e95041d7a6ccaf99e61
+stateful01-2,prepared,TRUE,exact,TRUE,6.94,3.189,1.17,196448,,0,[],80d3dce15cee13fba7237d44bd8758ff30060c5ca61f0e95041d7a6ccaf99e61
+stateful01-2,prepared,TRUE,cegar,TRUE,10.81,4.887,2.476,222312,2,0,[],80d3dce15cee13fba7237d44bd8758ff30060c5ca61f0e95041d7a6ccaf99e61
+29_three,prepared,TRUE,cbmc,TRUE,0.2,0.265,,17528,,0,,8ac896cad059b8a90f4f08016c5fdb916ee11d616ccaecf2ef38cef9fdb9cde3
+29_three,prepared,TRUE,raw,TRUE,13.0,7.029,1.547,212416,,0,possible loss of soundness,8ac896cad059b8a90f4f08016c5fdb916ee11d616ccaecf2ef38cef9fdb9cde3
+29_three,prepared,TRUE,cons,TRUE,9.65,3.846,1.031,224576,,0,possible loss of soundness,8ac896cad059b8a90f4f08016c5fdb916ee11d616ccaecf2ef38cef9fdb9cde3
+29_three,prepared,TRUE,exact,TL,61.05,52.738,,460764,,152,CPU limit,8ac896cad059b8a90f4f08016c5fdb916ee11d616ccaecf2ef38cef9fdb9cde3
+29_three,prepared,TRUE,cegar,TRUE,9.86,4.6,1.567,215204,1,0,[],8ac896cad059b8a90f4f08016c5fdb916ee11d616ccaecf2ef38cef9fdb9cde3
+29_bug,prepared,FALSE,cbmc,FALSE,0.17,0.215,,15348,,10,[reach_error.assertion.1] line 19 assertion 0: FAILURE,6ecce36d86f417756a884adda9019902c9f6ff9324d176e1543ca15e0dfd4c22
+29_bug,prepared,FALSE,raw,FALSE,10.58,5.774,0.908,203468,,0,possible loss of soundness,6ecce36d86f417756a884adda9019902c9f6ff9324d176e1543ca15e0dfd4c22
+29_bug,prepared,FALSE,cons,UNKNOWN,6.35,2.641,0.355,208380,,0,possible loss of soundness,6ecce36d86f417756a884adda9019902c9f6ff9324d176e1543ca15e0dfd4c22
+29_bug,prepared,FALSE,exact,FALSE,8.2,3.687,0.757,195604,,0,[],6ecce36d86f417756a884adda9019902c9f6ff9324d176e1543ca15e0dfd4c22
+29_bug,prepared,FALSE,cegar,FALSE,15.55,7.881,3.025,212944,2,0,[],6ecce36d86f417756a884adda9019902c9f6ff9324d176e1543ca15e0dfd4c22
+mutant,prepared,FALSE,cbmc,FALSE,57.38,57.498,,657892,,10,[reach_error.assertion.1] line 13 assertion 0: FAILURE,6fb32e5f89b1eb0229f49f87e0e1327b5f7ee92230386d888dbaa1e6dca9ceb1
+mutant,prepared,FALSE,raw,FALSE,10.48,5.12,0.848,212972,,0,possible loss of soundness,6fb32e5f89b1eb0229f49f87e0e1327b5f7ee92230386d888dbaa1e6dca9ceb1
+mutant,prepared,FALSE,cons,UNKNOWN,5.89,2.382,0.348,223780,,0,possible loss of soundness,6fb32e5f89b1eb0229f49f87e0e1327b5f7ee92230386d888dbaa1e6dca9ceb1
+mutant,prepared,FALSE,exact,FALSE,8.94,4.143,1.457,208000,,0,[],6fb32e5f89b1eb0229f49f87e0e1327b5f7ee92230386d888dbaa1e6dca9ceb1
+mutant,prepared,FALSE,cegar,FALSE,16.68,8.475,3.92,232148,2,0,[],6fb32e5f89b1eb0229f49f87e0e1327b5f7ee92230386d888dbaa1e6dca9ceb1
+03_incdec-scalar,prepared,TRUE,cbmc,TRUE,1.14,1.169,,36176,,0,,9ccba9d26780697395ad1ccc1a070255db32ab39f274db305d796e9fef16ee3a
+03_incdec-scalar,prepared,TRUE,raw,FALSE,12.96,6.741,1.57,198836,,0,possible loss of soundness,9ccba9d26780697395ad1ccc1a070255db32ab39f274db305d796e9fef16ee3a
+03_incdec-scalar,prepared,TRUE,cons,UNKNOWN,6.18,2.629,0.508,213436,,0,possible loss of soundness,9ccba9d26780697395ad1ccc1a070255db32ab39f274db305d796e9fef16ee3a
+03_incdec-scalar,prepared,TRUE,exact,TL,61.22,54.503,,458828,,152,CPU limit,9ccba9d26780697395ad1ccc1a070255db32ab39f274db305d796e9fef16ee3a
+03_incdec-scalar,prepared,TRUE,cegar,TL,60.54,46.859,,489176,0,152,CPU limit,9ccba9d26780697395ad1ccc1a070255db32ab39f274db305d796e9fef16ee3a
+race-1_1-join,ldv-races,TRUE,cbmc,PTR,0.38,0.417,,17996,,6,pointer handling for concurrency is unsound,ab598119c4148bae0d8b880ae1fca3b30d4f7d9a1b46bb07e7f3565fa04f9e72
+race-1_1-join,ldv-races,TRUE,raw,TRUE,13.25,7.009,1.562,220796,,0,possible loss of soundness,ab598119c4148bae0d8b880ae1fca3b30d4f7d9a1b46bb07e7f3565fa04f9e72
+race-1_1-join,ldv-races,TRUE,cons,TRUE,7.55,3.188,0.923,223288,,0,possible loss of soundness,ab598119c4148bae0d8b880ae1fca3b30d4f7d9a1b46bb07e7f3565fa04f9e72
+race-1_1-join,ldv-races,TRUE,exact,UNKNOWN,11.77,5.568,0.477,178136,,0,[dynamic mutex initialization (use static mutexes) at line 1705],ab598119c4148bae0d8b880ae1fca3b30d4f7d9a1b46bb07e7f3565fa04f9e72
+race-1_1-join,ldv-races,TRUE,cegar,UNKNOWN,8.57,3.337,0.307,198328,1,0,[dynamic mutex initialization (use static mutexes) at line 1705],ab598119c4148bae0d8b880ae1fca3b30d4f7d9a1b46bb07e7f3565fa04f9e72
+race-1_2-join,ldv-races,FALSE,cbmc,PTR,0.46,0.617,,17864,,6,pointer handling for concurrency is unsound,fd4c3d19582748238e9ca587d159d6e8fc23db581cd4de03be73dc785992e03f
+race-1_2-join,ldv-races,FALSE,raw,FALSE,15.86,9.198,2.03,222424,,0,possible loss of soundness,fd4c3d19582748238e9ca587d159d6e8fc23db581cd4de03be73dc785992e03f
+race-1_2-join,ldv-races,FALSE,cons,UNKNOWN,8.99,3.741,0.96,225824,,0,possible loss of soundness,fd4c3d19582748238e9ca587d159d6e8fc23db581cd4de03be73dc785992e03f
+race-1_2-join,ldv-races,FALSE,exact,UNKNOWN,14.18,6.607,0.574,186364,,0,[dynamic mutex initialization (use static mutexes) at line 1708],fd4c3d19582748238e9ca587d159d6e8fc23db581cd4de03be73dc785992e03f
+race-1_2-join,ldv-races,FALSE,cegar,UNKNOWN,10.92,4.286,0.543,198972,1,0,[dynamic mutex initialization (use static mutexes) at line 1708],fd4c3d19582748238e9ca587d159d6e8fc23db581cd4de03be73dc785992e03f
+race-1_3-join,ldv-races,FALSE,cbmc,PTR,0.4,0.466,,18004,,6,pointer handling for concurrency is unsound,8c7f2059024755e8d2127555397365a96bb56530f6a4795548fd916204307c42
+race-1_3-join,ldv-races,FALSE,raw,FALSE,14.44,7.55,2.313,223320,,0,possible loss of soundness,8c7f2059024755e8d2127555397365a96bb56530f6a4795548fd916204307c42
+race-1_3-join,ldv-races,FALSE,cons,UNKNOWN,8.73,3.541,0.838,225468,,0,possible loss of soundness,8c7f2059024755e8d2127555397365a96bb56530f6a4795548fd916204307c42
+race-1_3-join,ldv-races,FALSE,exact,UNKNOWN,10.57,5.278,0.325,177196,,0,[dynamic mutex initialization (use static mutexes) at line 1708],8c7f2059024755e8d2127555397365a96bb56530f6a4795548fd916204307c42
+race-1_3-join,ldv-races,FALSE,cegar,UNKNOWN,10.0,4.258,0.416,191192,1,0,[dynamic mutex initialization (use static mutexes) at line 1708],8c7f2059024755e8d2127555397365a96bb56530f6a4795548fd916204307c42
+race-2_1-container_of,ldv-races,TRUE,cbmc,PTR,0.35,0.416,,16428,,6,pointer handling for concurrency is unsound,edceb7bcc6473f68e1454dc7ab02ec33e8dca99fdd725419b9e71852c466530e
+race-2_1-container_of,ldv-races,TRUE,raw,FALSE,13.98,7.624,1.742,232708,,0,possible loss of soundness,edceb7bcc6473f68e1454dc7ab02ec33e8dca99fdd725419b9e71852c466530e
+race-2_1-container_of,ldv-races,TRUE,cons,UNKNOWN,7.85,3.283,0.793,221148,,0,possible loss of soundness,edceb7bcc6473f68e1454dc7ab02ec33e8dca99fdd725419b9e71852c466530e
+race-2_1-container_of,ldv-races,TRUE,exact,UNKNOWN,10.67,5.184,0.325,177800,,0,[unsupported scalar type struct my_data at line 3945],edceb7bcc6473f68e1454dc7ab02ec33e8dca99fdd725419b9e71852c466530e
+race-2_1-container_of,ldv-races,TRUE,cegar,UNKNOWN,10.23,4.631,0.347,195872,1,0,[unsupported scalar type struct my_data at line 3945],edceb7bcc6473f68e1454dc7ab02ec33e8dca99fdd725419b9e71852c466530e
+race-2_2-container_of,ldv-races,FALSE,cbmc,PTR,0.23,0.315,,16440,,6,pointer handling for concurrency is unsound,6053c0f6a5de5dc1a7614e5acfd1de5bdb570ebc833d8c4c70a1e68bd98ac1b0
+race-2_2-container_of,ldv-races,FALSE,raw,FALSE,13.04,6.393,1.206,216008,,0,possible loss of soundness,6053c0f6a5de5dc1a7614e5acfd1de5bdb570ebc833d8c4c70a1e68bd98ac1b0
+race-2_2-container_of,ldv-races,FALSE,cons,UNKNOWN,7.8,3.298,0.6,216464,,0,possible loss of soundness,6053c0f6a5de5dc1a7614e5acfd1de5bdb570ebc833d8c4c70a1e68bd98ac1b0
+race-2_2-container_of,ldv-races,FALSE,exact,UNKNOWN,10.39,4.992,0.338,174816,,0,[unsupported scalar type struct my_data at line 3953],6053c0f6a5de5dc1a7614e5acfd1de5bdb570ebc833d8c4c70a1e68bd98ac1b0
+race-2_2-container_of,ldv-races,FALSE,cegar,UNKNOWN,10.29,4.563,0.355,196960,1,0,[unsupported scalar type struct my_data at line 3953],6053c0f6a5de5dc1a7614e5acfd1de5bdb570ebc833d8c4c70a1e68bd98ac1b0
+race-2_3-container_of,ldv-races,FALSE,cbmc,PTR,0.29,0.366,,16500,,6,pointer handling for concurrency is unsound,11cd6df53312b6388eb67fa3ddad4ddfe9675663ccf0a1507d8b60fd9abceccc
+race-2_3-container_of,ldv-races,FALSE,raw,FALSE,14.72,7.218,1.584,220264,,0,possible loss of soundness,11cd6df53312b6388eb67fa3ddad4ddfe9675663ccf0a1507d8b60fd9abceccc
+race-2_3-container_of,ldv-races,FALSE,cons,UNKNOWN,8.8,3.74,0.84,216532,,0,possible loss of soundness,11cd6df53312b6388eb67fa3ddad4ddfe9675663ccf0a1507d8b60fd9abceccc
+race-2_3-container_of,ldv-races,FALSE,exact,UNKNOWN,11.46,5.545,0.275,176448,,0,[unsupported scalar type struct my_data at line 3965],11cd6df53312b6388eb67fa3ddad4ddfe9675663ccf0a1507d8b60fd9abceccc
+race-2_3-container_of,ldv-races,FALSE,cegar,UNKNOWN,11.2,5.027,0.434,202348,1,0,[unsupported scalar type struct my_data at line 3965],11cd6df53312b6388eb67fa3ddad4ddfe9675663ccf0a1507d8b60fd9abceccc
+race-2_4-container_of,ldv-races,FALSE,cbmc,PTR,0.36,0.416,,16292,,6,pointer handling for concurrency is unsound,2872c384167f2e3876e0fc6c6cdca366b47c7b8757c341fcf44d3890af023ea5
+race-2_4-container_of,ldv-races,FALSE,raw,FALSE,13.31,6.661,1.569,221472,,0,possible loss of soundness,2872c384167f2e3876e0fc6c6cdca366b47c7b8757c341fcf44d3890af023ea5
+race-2_4-container_of,ldv-races,FALSE,cons,UNKNOWN,9.34,3.937,0.918,218772,,0,possible loss of soundness,2872c384167f2e3876e0fc6c6cdca366b47c7b8757c341fcf44d3890af023ea5
+race-2_4-container_of,ldv-races,FALSE,exact,UNKNOWN,11.25,6.296,0.475,179864,,0,[unsupported scalar type struct my_data at line 3965],2872c384167f2e3876e0fc6c6cdca366b47c7b8757c341fcf44d3890af023ea5
+race-2_4-container_of,ldv-races,FALSE,cegar,UNKNOWN,12.48,6.449,0.48,179508,1,0,[unsupported scalar type struct my_data at line 3965],2872c384167f2e3876e0fc6c6cdca366b47c7b8757c341fcf44d3890af023ea5
+race-2_5-container_of,ldv-races,FALSE,cbmc,PTR,0.3,0.366,,16372,,6,pointer handling for concurrency is unsound,3c93f158b090fed5438343046820ebde54acd91fe2fe757fc7dc28475dc42a7e
+race-2_5-container_of,ldv-races,FALSE,raw,FALSE,12.65,6.734,1.67,216308,,0,possible loss of soundness,3c93f158b090fed5438343046820ebde54acd91fe2fe757fc7dc28475dc42a7e
+race-2_5-container_of,ldv-races,FALSE,cons,UNKNOWN,8.43,3.488,0.854,218440,,0,possible loss of soundness,3c93f158b090fed5438343046820ebde54acd91fe2fe757fc7dc28475dc42a7e
+race-2_5-container_of,ldv-races,FALSE,exact,UNKNOWN,11.32,5.825,0.365,178540,,0,[unsupported scalar type struct my_data at line 3965],3c93f158b090fed5438343046820ebde54acd91fe2fe757fc7dc28475dc42a7e
+race-2_5-container_of,ldv-races,FALSE,cegar,UNKNOWN,11.84,6.366,0.518,183808,1,0,[unsupported scalar type struct my_data at line 3965],3c93f158b090fed5438343046820ebde54acd91fe2fe757fc7dc28475dc42a7e
+race-3_1-container_of-global,ldv-races,TRUE,cbmc,PTR,0.31,0.366,,16384,,6,pointer handling for concurrency is unsound,75716fdd637a22328d600b3257cf24f40a7920b464397c315485c5ed90fb6ece
+race-3_1-container_of-global,ldv-races,TRUE,raw,FALSE,12.42,6.302,1.165,214112,,0,possible loss of soundness,75716fdd637a22328d600b3257cf24f40a7920b464397c315485c5ed90fb6ece
+race-3_1-container_of-global,ldv-races,TRUE,cons,UNKNOWN,8.1,3.392,0.716,219368,,0,possible loss of soundness,75716fdd637a22328d600b3257cf24f40a7920b464397c315485c5ed90fb6ece
+race-3_1-container_of-global,ldv-races,TRUE,exact,UNKNOWN,11.66,5.881,0.387,180916,,0,[unsupported scalar type struct my_data at line 3946],75716fdd637a22328d600b3257cf24f40a7920b464397c315485c5ed90fb6ece
+race-3_1-container_of-global,ldv-races,TRUE,cegar,UNKNOWN,10.95,5.508,0.473,181136,1,0,[unsupported scalar type struct my_data at line 3946],75716fdd637a22328d600b3257cf24f40a7920b464397c315485c5ed90fb6ece
+race-3_2-container_of-global,ldv-races,FALSE,cbmc,PTR,0.3,0.366,,16332,,6,pointer handling for concurrency is unsound,0b03aab73b78beaf1bb7c49b9c847245bb2e0f74d5ca4021b62d8afb0b1e5702
+race-3_2-container_of-global,ldv-races,FALSE,raw,FALSE,10.58,5.267,1.431,211680,,0,possible loss of soundness,0b03aab73b78beaf1bb7c49b9c847245bb2e0f74d5ca4021b62d8afb0b1e5702
+race-3_2-container_of-global,ldv-races,FALSE,cons,UNKNOWN,8.73,3.597,0.941,235476,,0,possible loss of soundness,0b03aab73b78beaf1bb7c49b9c847245bb2e0f74d5ca4021b62d8afb0b1e5702
+race-3_2-container_of-global,ldv-races,FALSE,exact,UNKNOWN,9.41,4.162,0.267,179076,,0,[unsupported scalar type struct my_data at line 3956],0b03aab73b78beaf1bb7c49b9c847245bb2e0f74d5ca4021b62d8afb0b1e5702
+race-3_2-container_of-global,ldv-races,FALSE,cegar,UNKNOWN,10.74,5.194,0.36,179088,1,0,[unsupported scalar type struct my_data at line 3956],0b03aab73b78beaf1bb7c49b9c847245bb2e0f74d5ca4021b62d8afb0b1e5702
+race-4_1-thread_local_vars,ldv-races,TRUE,cbmc,PTR,0.37,0.416,,18276,,6,pointer handling for concurrency is unsound,a9552a698db9701543deeff63aa990ab8fc4764b65dba5035623425bdf77554d
+race-4_1-thread_local_vars,ldv-races,TRUE,raw,UNKNOWN,13.7,7.178,2.249,209136,,0,possible loss of soundness,a9552a698db9701543deeff63aa990ab8fc4764b65dba5035623425bdf77554d
+race-4_1-thread_local_vars,ldv-races,TRUE,cons,UNKNOWN,10.01,4.293,1.454,220608,,0,possible loss of soundness,a9552a698db9701543deeff63aa990ab8fc4764b65dba5035623425bdf77554d
+race-4_1-thread_local_vars,ldv-races,TRUE,exact,UNKNOWN,10.85,4.737,0.327,185592,,0,[dynamic mutex initialization (use static mutexes) at line 1776],a9552a698db9701543deeff63aa990ab8fc4764b65dba5035623425bdf77554d
+race-4_1-thread_local_vars,ldv-races,TRUE,cegar,UNKNOWN,12.52,5.847,0.515,205148,1,0,[dynamic mutex initialization (use static mutexes) at line 1776],a9552a698db9701543deeff63aa990ab8fc4764b65dba5035623425bdf77554d
+char_generic_nvram_nvram_unlocked_ioctl_write_nvram,pthread-driver-races,TRUE,cbmc,BOUND,1.52,1.57,,43604,,10,[write_nvram.unwind.0] line 6740 unwinding assertion loop 0: FAILURE,e477555710806f589e2df4355d107ec5094f895ba0eeca2a28a6fd25b09e9340
+char_generic_nvram_nvram_unlocked_ioctl_write_nvram,pthread-driver-races,TRUE,raw,TRUE,22.44,9.878,3.511,358500,,0,ignored indirect call ignored inline assembly possible loss of soundness,e477555710806f589e2df4355d107ec5094f895ba0eeca2a28a6fd25b09e9340
+char_generic_nvram_nvram_unlocked_ioctl_write_nvram,pthread-driver-races,TRUE,cons,TRUE,15.9,5.917,1.831,350792,,0,ignored indirect call ignored inline assembly possible loss of soundness,e477555710806f589e2df4355d107ec5094f895ba0eeca2a28a6fd25b09e9340
+char_generic_nvram_nvram_unlocked_ioctl_write_nvram,pthread-driver-races,TRUE,exact,TL,60.96,40.975,,504704,,152,CPU limit ignored inline assembly,e477555710806f589e2df4355d107ec5094f895ba0eeca2a28a6fd25b09e9340
+char_generic_nvram_nvram_unlocked_ioctl_write_nvram,pthread-driver-races,TRUE,cegar,TL,61.29,41.625,,482836,0,152,CPU limit ignored inline assembly,e477555710806f589e2df4355d107ec5094f895ba0eeca2a28a6fd25b09e9340
+char_generic_nvram_read_nvram_nvram_unlocked_ioctl,pthread-driver-races,TRUE,cbmc,BOUND,1.48,1.527,,43268,,10,[read_nvram.unwind.0] line 6723 unwinding assertion loop 0: FAILURE,3cf9a63e6b69549a73ec0cdf90051f21ab19a39a485979f4709a706d3ba6e298
+char_generic_nvram_read_nvram_nvram_unlocked_ioctl,pthread-driver-races,TRUE,raw,TRUE,21.62,9.568,3.542,332376,,0,ignored indirect call ignored inline assembly possible loss of soundness,3cf9a63e6b69549a73ec0cdf90051f21ab19a39a485979f4709a706d3ba6e298
+char_generic_nvram_read_nvram_nvram_unlocked_ioctl,pthread-driver-races,TRUE,cons,TRUE,15.89,5.802,2.036,351300,,0,ignored indirect call ignored inline assembly possible loss of soundness,3cf9a63e6b69549a73ec0cdf90051f21ab19a39a485979f4709a706d3ba6e298
+char_generic_nvram_read_nvram_nvram_unlocked_ioctl,pthread-driver-races,TRUE,exact,TL,60.62,42.801,,510860,,152,CPU limit ignored inline assembly,3cf9a63e6b69549a73ec0cdf90051f21ab19a39a485979f4709a706d3ba6e298
+char_generic_nvram_read_nvram_nvram_unlocked_ioctl,pthread-driver-races,TRUE,cegar,TL,60.94,35.062,,636164,0,152,CPU limit ignored inline assembly,3cf9a63e6b69549a73ec0cdf90051f21ab19a39a485979f4709a706d3ba6e298
+char_generic_nvram_read_nvram_write_nvram,pthread-driver-races,FALSE,cbmc,FALSE,3.05,3.124,,49452,,10,[reach_error.assertion.1] line 168 assertion 0: FAILURE | [read_nvram.unwind.0] line 6729 unwinding assertion loop 0: FAILURE | [write_nvram.unwind.0] line 6757 unwinding assertion loop 0: FAILURE,f16b4cfe031f645c2fa5eeec572887c79d8e9243727503d849e4b19e0e31cc63
+char_generic_nvram_read_nvram_write_nvram,pthread-driver-races,FALSE,raw,FALSE,31.77,17.458,11.434,373388,,0,ignored indirect call ignored inline assembly possible loss of soundness,f16b4cfe031f645c2fa5eeec572887c79d8e9243727503d849e4b19e0e31cc63
+char_generic_nvram_read_nvram_write_nvram,pthread-driver-races,FALSE,cons,UNKNOWN,21.83,10.42,6.744,356332,,0,ignored indirect call ignored inline assembly possible loss of soundness,f16b4cfe031f645c2fa5eeec572887c79d8e9243727503d849e4b19e0e31cc63
+char_generic_nvram_read_nvram_write_nvram,pthread-driver-races,FALSE,exact,TL,61.02,42.534,,495240,,152,CPU limit ignored inline assembly,f16b4cfe031f645c2fa5eeec572887c79d8e9243727503d849e4b19e0e31cc63
+char_generic_nvram_read_nvram_write_nvram,pthread-driver-races,FALSE,cegar,TL,61.08,39.805,,622084,0,152,CPU limit ignored inline assembly,f16b4cfe031f645c2fa5eeec572887c79d8e9243727503d849e4b19e0e31cc63
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_configure,pthread-driver-races,TRUE,cbmc,BOUND,0.92,0.979,,36244,,10,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,df7fa7eec95bab47c67f862bd954f827760c4ea9c6beb00b6e78ec0a93177a68
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_configure,pthread-driver-races,TRUE,raw,TRUE,28.89,16.915,8.931,374372,,0,ignored indirect call ignored inline assembly possible loss of soundness,df7fa7eec95bab47c67f862bd954f827760c4ea9c6beb00b6e78ec0a93177a68
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_configure,pthread-driver-races,TRUE,cons,TRUE,17.6,7.464,4.063,374052,,0,ignored indirect call ignored inline assembly possible loss of soundness,df7fa7eec95bab47c67f862bd954f827760c4ea9c6beb00b6e78ec0a93177a68
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_configure,pthread-driver-races,TRUE,exact,UNKNOWN,15.3,5.931,0.756,249004,,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,df7fa7eec95bab47c67f862bd954f827760c4ea9c6beb00b6e78ec0a93177a68
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_configure,pthread-driver-races,TRUE,cegar,UNKNOWN,15.7,5.633,0.609,264852,1,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,df7fa7eec95bab47c67f862bd954f827760c4ea9c6beb00b6e78ec0a93177a68
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_current,pthread-driver-races,FALSE,cbmc,BOUND,1.0,1.087,,35976,,10,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,d3a3e55f3cfe34a05ba47029f7efb8c2dd052f2d00ba096c047292206c1d271f
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_current,pthread-driver-races,FALSE,raw,TL,61.29,45.168,,526924,,152,CPU limit ignored indirect call ignored inline assembly possible loss of soundness,d3a3e55f3cfe34a05ba47029f7efb8c2dd052f2d00ba096c047292206c1d271f
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_current,pthread-driver-races,FALSE,cons,TL,60.65,47.449,,544016,,152,CPU limit ignored indirect call ignored inline assembly possible loss of soundness,d3a3e55f3cfe34a05ba47029f7efb8c2dd052f2d00ba096c047292206c1d271f
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_current,pthread-driver-races,FALSE,exact,UNKNOWN,15.12,5.835,0.819,255656,,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,d3a3e55f3cfe34a05ba47029f7efb8c2dd052f2d00ba096c047292206c1d271f
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_current,pthread-driver-races,FALSE,cegar,UNKNOWN,14.6,5.17,0.517,260884,1,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,d3a3e55f3cfe34a05ba47029f7efb8c2dd052f2d00ba096c047292206c1d271f
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_get,pthread-driver-races,TRUE,cbmc,BOUND,1.47,1.594,,36160,,10,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,212b62cf626083e30cc95736f06fff6a745df8bac0aff3a662639c1834405615
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_get,pthread-driver-races,TRUE,raw,TRUE,35.38,19.547,9.134,387108,,0,ignored indirect call ignored inline assembly possible loss of soundness,212b62cf626083e30cc95736f06fff6a745df8bac0aff3a662639c1834405615
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_get,pthread-driver-races,TRUE,cons,TRUE,21.37,8.984,4.772,349740,,0,ignored indirect call ignored inline assembly possible loss of soundness,212b62cf626083e30cc95736f06fff6a745df8bac0aff3a662639c1834405615
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_get,pthread-driver-races,TRUE,exact,UNKNOWN,16.77,7.86,1.113,256096,,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,212b62cf626083e30cc95736f06fff6a745df8bac0aff3a662639c1834405615
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_get,pthread-driver-races,TRUE,cegar,UNKNOWN,14.75,5.164,0.579,262508,1,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,212b62cf626083e30cc95736f06fff6a745df8bac0aff3a662639c1834405615
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_set,pthread-driver-races,FALSE,cbmc,BOUND,1.69,1.764,,36156,,10,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,5058ef86dbe5e6eee2491c0b20004f4848bfe54ca6f87e0f9567c403d9445685
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_set,pthread-driver-races,FALSE,raw,TL,60.88,45.207,,522296,,152,CPU limit ignored indirect call ignored inline assembly possible loss of soundness,5058ef86dbe5e6eee2491c0b20004f4848bfe54ca6f87e0f9567c403d9445685
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_set,pthread-driver-races,FALSE,cons,TL,61.74,40.406,,530876,,152,CPU limit ignored indirect call ignored inline assembly possible loss of soundness,5058ef86dbe5e6eee2491c0b20004f4848bfe54ca6f87e0f9567c403d9445685
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_set,pthread-driver-races,FALSE,exact,UNKNOWN,17.17,8.379,0.818,248912,,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,5058ef86dbe5e6eee2491c0b20004f4848bfe54ca6f87e0f9567c403d9445685
+char_pc8736x_gpio_pc8736x_gpio_change_pc8736x_gpio_set,pthread-driver-races,FALSE,cegar,UNKNOWN,14.93,5.316,0.583,258344,1,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,5058ef86dbe5e6eee2491c0b20004f4848bfe54ca6f87e0f9567c403d9445685
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_current,pthread-driver-races,TRUE,cbmc,BOUND,1.65,1.703,,36096,,10,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,e79bcf24f8556091898335f12543e50ef47099568f3b9f19c71ab0b336b54793
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_current,pthread-driver-races,TRUE,raw,TRUE,38.32,21.718,12.709,364324,,0,ignored indirect call ignored inline assembly possible loss of soundness,e79bcf24f8556091898335f12543e50ef47099568f3b9f19c71ab0b336b54793
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_current,pthread-driver-races,TRUE,cons,TRUE,23.18,9.8,5.111,362788,,0,ignored indirect call ignored inline assembly possible loss of soundness,e79bcf24f8556091898335f12543e50ef47099568f3b9f19c71ab0b336b54793
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_current,pthread-driver-races,TRUE,exact,UNKNOWN,15.45,7.449,0.798,239836,,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,e79bcf24f8556091898335f12543e50ef47099568f3b9f19c71ab0b336b54793
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_current,pthread-driver-races,TRUE,cegar,UNKNOWN,16.22,5.735,0.462,269444,1,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,e79bcf24f8556091898335f12543e50ef47099568f3b9f19c71ab0b336b54793
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_get,pthread-driver-races,TRUE,cbmc,BOUND,1.38,1.426,,36204,,10,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,6e4fde62b7556080f75da203b3bd2d7f9da7850c5eed83f69b49c67d71be5ab4
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_get,pthread-driver-races,TRUE,raw,TRUE,25.02,11.417,3.807,349676,,0,ignored indirect call ignored inline assembly possible loss of soundness,6e4fde62b7556080f75da203b3bd2d7f9da7850c5eed83f69b49c67d71be5ab4
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_get,pthread-driver-races,TRUE,cons,TRUE,20.29,7.328,2.367,356808,,0,ignored indirect call ignored inline assembly possible loss of soundness,6e4fde62b7556080f75da203b3bd2d7f9da7850c5eed83f69b49c67d71be5ab4
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_get,pthread-driver-races,TRUE,exact,UNKNOWN,16.81,7.502,0.947,259756,,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,6e4fde62b7556080f75da203b3bd2d7f9da7850c5eed83f69b49c67d71be5ab4
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_get,pthread-driver-races,TRUE,cegar,UNKNOWN,15.1,5.418,0.497,263624,1,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,6e4fde62b7556080f75da203b3bd2d7f9da7850c5eed83f69b49c67d71be5ab4
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_set,pthread-driver-races,TRUE,cbmc,BOUND,1.3,1.384,,36124,,10,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,aa133422552de0610837a2deb1a14119423d1ca33548c451c53b250255d01f33
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_set,pthread-driver-races,TRUE,raw,TRUE,30.26,16.285,9.77,353744,,0,ignored indirect call ignored inline assembly possible loss of soundness,aa133422552de0610837a2deb1a14119423d1ca33548c451c53b250255d01f33
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_set,pthread-driver-races,TRUE,cons,TRUE,23.57,9.929,4.892,371708,,0,ignored indirect call ignored inline assembly possible loss of soundness,aa133422552de0610837a2deb1a14119423d1ca33548c451c53b250255d01f33
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_set,pthread-driver-races,TRUE,exact,UNKNOWN,14.73,7.692,1.019,243140,,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,aa133422552de0610837a2deb1a14119423d1ca33548c451c53b250255d01f33
+char_pc8736x_gpio_pc8736x_gpio_configure_pc8736x_gpio_set,pthread-driver-races,TRUE,cegar,UNKNOWN,14.05,5.814,0.574,244824,1,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,aa133422552de0610837a2deb1a14119423d1ca33548c451c53b250255d01f33
+char_pc8736x_gpio_pc8736x_gpio_current_pc8736x_gpio_get,pthread-driver-races,TRUE,cbmc,BOUND,1.65,1.704,,36184,,10,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,238fd17c3adac8612f24cbd75a742fc329bc3c216876180038024ac78a9a7cb3
+char_pc8736x_gpio_pc8736x_gpio_current_pc8736x_gpio_get,pthread-driver-races,TRUE,raw,TRUE,23.53,10.398,4.071,323908,,0,ignored indirect call ignored inline assembly possible loss of soundness,238fd17c3adac8612f24cbd75a742fc329bc3c216876180038024ac78a9a7cb3
+char_pc8736x_gpio_pc8736x_gpio_current_pc8736x_gpio_get,pthread-driver-races,TRUE,cons,TRUE,26.52,10.78,4.438,363232,,0,ignored indirect call ignored inline assembly possible loss of soundness,238fd17c3adac8612f24cbd75a742fc329bc3c216876180038024ac78a9a7cb3
+char_pc8736x_gpio_pc8736x_gpio_current_pc8736x_gpio_get,pthread-driver-races,TRUE,exact,UNKNOWN,16.51,7.514,0.896,240256,,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,238fd17c3adac8612f24cbd75a742fc329bc3c216876180038024ac78a9a7cb3
+char_pc8736x_gpio_pc8736x_gpio_current_pc8736x_gpio_get,pthread-driver-races,TRUE,cegar,UNKNOWN,15.4,5.835,0.559,254528,1,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,238fd17c3adac8612f24cbd75a742fc329bc3c216876180038024ac78a9a7cb3
+char_pc8736x_gpio_pc8736x_gpio_current_pc8736x_gpio_set,pthread-driver-races,FALSE,cbmc,BOUND,1.5,1.544,,36240,,10,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,3525eea4a1f6b36d130124e825449a8b102df7499c840f0823cafae46c935168
+char_pc8736x_gpio_pc8736x_gpio_current_pc8736x_gpio_set,pthread-driver-races,FALSE,raw,TL,61.08,46.671,,531424,,152,CPU limit ignored indirect call ignored inline assembly possible loss of soundness,3525eea4a1f6b36d130124e825449a8b102df7499c840f0823cafae46c935168
+char_pc8736x_gpio_pc8736x_gpio_current_pc8736x_gpio_set,pthread-driver-races,FALSE,cons,TL,62.21,43.304,,528452,,152,CPU limit ignored indirect call ignored inline assembly possible loss of soundness,3525eea4a1f6b36d130124e825449a8b102df7499c840f0823cafae46c935168
+char_pc8736x_gpio_pc8736x_gpio_current_pc8736x_gpio_set,pthread-driver-races,FALSE,exact,UNKNOWN,13.21,5.92,0.677,236620,,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,3525eea4a1f6b36d130124e825449a8b102df7499c840f0823cafae46c935168
+char_pc8736x_gpio_pc8736x_gpio_current_pc8736x_gpio_set,pthread-driver-races,FALSE,cegar,UNKNOWN,15.28,5.743,0.607,246620,1,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,3525eea4a1f6b36d130124e825449a8b102df7499c840f0823cafae46c935168
+char_pc8736x_gpio_pc8736x_gpio_get_pc8736x_gpio_set,pthread-driver-races,TRUE,cbmc,BOUND,1.35,1.389,,36048,,10,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,577693e5e78aa1cd5f003fbc02cb38d9aba6331a1e3dd51df72338e88a3da308
+char_pc8736x_gpio_pc8736x_gpio_get_pc8736x_gpio_set,pthread-driver-races,TRUE,raw,TRUE,22.61,9.573,3.66,380172,,0,ignored indirect call ignored inline assembly possible loss of soundness,577693e5e78aa1cd5f003fbc02cb38d9aba6331a1e3dd51df72338e88a3da308
+char_pc8736x_gpio_pc8736x_gpio_get_pc8736x_gpio_set,pthread-driver-races,TRUE,cons,TRUE,36.07,19.675,9.215,362464,,0,ignored indirect call ignored inline assembly possible loss of soundness,577693e5e78aa1cd5f003fbc02cb38d9aba6331a1e3dd51df72338e88a3da308
+char_pc8736x_gpio_pc8736x_gpio_get_pc8736x_gpio_set,pthread-driver-races,TRUE,exact,UNKNOWN,19.05,8.035,0.926,258352,,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,577693e5e78aa1cd5f003fbc02cb38d9aba6331a1e3dd51df72338e88a3da308
+char_pc8736x_gpio_pc8736x_gpio_get_pc8736x_gpio_set,pthread-driver-races,TRUE,cegar,UNKNOWN,13.53,5.921,0.514,258852,1,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,577693e5e78aa1cd5f003fbc02cb38d9aba6331a1e3dd51df72338e88a3da308
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_change,pthread-driver-races,TRUE,cbmc,BOUND,1.12,1.187,,36108,,10,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,9f859d492e3e102cf6665a5b6a13c3d10f15033688958e188049291ffe083dbf
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_change,pthread-driver-races,TRUE,raw,TRUE,28.63,13.373,7.562,383728,,0,ignored indirect call ignored inline assembly possible loss of soundness,9f859d492e3e102cf6665a5b6a13c3d10f15033688958e188049291ffe083dbf
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_change,pthread-driver-races,TRUE,cons,TRUE,35.16,19.253,10.137,371636,,0,ignored indirect call ignored inline assembly possible loss of soundness,9f859d492e3e102cf6665a5b6a13c3d10f15033688958e188049291ffe083dbf
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_change,pthread-driver-races,TRUE,exact,UNKNOWN,17.17,7.183,0.876,240668,,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,9f859d492e3e102cf6665a5b6a13c3d10f15033688958e188049291ffe083dbf
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_change,pthread-driver-races,TRUE,cegar,UNKNOWN,17.96,7.664,0.971,264348,1,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,9f859d492e3e102cf6665a5b6a13c3d10f15033688958e188049291ffe083dbf
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_configure,pthread-driver-races,TRUE,cbmc,BOUND,0.99,1.024,,36328,,10,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,7368cc281eef66706c270d7943ff7388b44b30b8d1fe67825c0a517f3fc92958
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_configure,pthread-driver-races,TRUE,raw,TRUE,26.69,11.924,6.231,365700,,0,ignored indirect call ignored inline assembly possible loss of soundness,7368cc281eef66706c270d7943ff7388b44b30b8d1fe67825c0a517f3fc92958
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_configure,pthread-driver-races,TRUE,cons,TRUE,30.25,15.215,7.299,354468,,0,ignored indirect call ignored inline assembly possible loss of soundness,7368cc281eef66706c270d7943ff7388b44b30b8d1fe67825c0a517f3fc92958
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_configure,pthread-driver-races,TRUE,exact,UNKNOWN,19.71,8.161,0.734,258068,,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,7368cc281eef66706c270d7943ff7388b44b30b8d1fe67825c0a517f3fc92958
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_configure,pthread-driver-races,TRUE,cegar,UNKNOWN,16.68,6.793,0.72,257200,1,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,7368cc281eef66706c270d7943ff7388b44b30b8d1fe67825c0a517f3fc92958
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_current,pthread-driver-races,TRUE,cbmc,BOUND,0.96,1.024,,36272,,10,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,ce11a3b33fafbf37baaea8e2843c9552173edfc0d9ccf7a05cf3f53829d6373a
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_current,pthread-driver-races,TRUE,raw,TRUE,26.2,12.226,5.224,358368,,0,ignored indirect call ignored inline assembly possible loss of soundness,ce11a3b33fafbf37baaea8e2843c9552173edfc0d9ccf7a05cf3f53829d6373a
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_current,pthread-driver-races,TRUE,cons,TRUE,23.22,11.271,4.303,361956,,0,ignored indirect call ignored inline assembly possible loss of soundness,ce11a3b33fafbf37baaea8e2843c9552173edfc0d9ccf7a05cf3f53829d6373a
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_current,pthread-driver-races,TRUE,exact,UNKNOWN,17.98,8.103,1.319,253572,,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,ce11a3b33fafbf37baaea8e2843c9552173edfc0d9ccf7a05cf3f53829d6373a
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_current,pthread-driver-races,TRUE,cegar,UNKNOWN,16.39,6.799,0.697,261044,1,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,ce11a3b33fafbf37baaea8e2843c9552173edfc0d9ccf7a05cf3f53829d6373a
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_get,pthread-driver-races,TRUE,cbmc,BOUND,1.08,1.176,,35992,,10,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,8b4f79bcc680f11f3cbb6f960f060bcdaf2f9c3dfc3a1488ecd1f72719fa2236
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_get,pthread-driver-races,TRUE,raw,TRUE,29.99,13.97,5.848,366012,,0,ignored indirect call ignored inline assembly possible loss of soundness,8b4f79bcc680f11f3cbb6f960f060bcdaf2f9c3dfc3a1488ecd1f72719fa2236
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_get,pthread-driver-races,TRUE,cons,TRUE,24.11,11.71,4.559,355400,,0,ignored indirect call ignored inline assembly possible loss of soundness,8b4f79bcc680f11f3cbb6f960f060bcdaf2f9c3dfc3a1488ecd1f72719fa2236
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_get,pthread-driver-races,TRUE,exact,UNKNOWN,17.82,7.692,0.935,251492,,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,8b4f79bcc680f11f3cbb6f960f060bcdaf2f9c3dfc3a1488ecd1f72719fa2236
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_get,pthread-driver-races,TRUE,cegar,UNKNOWN,16.51,6.827,0.724,258024,1,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,8b4f79bcc680f11f3cbb6f960f060bcdaf2f9c3dfc3a1488ecd1f72719fa2236
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_set,pthread-driver-races,TRUE,cbmc,BOUND,1.15,1.286,,35948,,10,[external_alloc.unwind.0] line 6591 unwinding assertion loop 0: FAILURE,9e69f898eb2c5da9d63c9cb6f44e743c53081210a9c757325d09776d57c21bb6
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_set,pthread-driver-races,TRUE,raw,TRUE,40.7,21.49,10.714,361976,,0,ignored indirect call ignored inline assembly possible loss of soundness,9e69f898eb2c5da9d63c9cb6f44e743c53081210a9c757325d09776d57c21bb6
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_set,pthread-driver-races,TRUE,cons,TRUE,23.99,10.464,4.18,379168,,0,ignored indirect call ignored inline assembly possible loss of soundness,9e69f898eb2c5da9d63c9cb6f44e743c53081210a9c757325d09776d57c21bb6
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_set,pthread-driver-races,TRUE,exact,UNKNOWN,18.32,7.218,0.771,274484,,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,9e69f898eb2c5da9d63c9cb6f44e743c53081210a9c757325d09776d57c21bb6
+char_pc8736x_gpio_pc8736x_gpio_open_pc8736x_gpio_set,pthread-driver-races,TRUE,cegar,UNKNOWN,16.24,7.099,0.599,261256,1,0,[unsupported scalar type (u8 )[4] at line 6778] ignored inline assembly,9e69f898eb2c5da9d63c9cb6f44e743c53081210a9c757325d09776d57c21bb6
+cafe_ccic,ldv-linux-3.14-races,TRUE,cbmc,PTR,3.62,3.987,,47872,,6,pointer handling for concurrency is unsound,c58bc364903aab3e0f143ea0940d1f6b914be71bc821bca2b70310f31f2f21f8
+cafe_ccic,ldv-linux-3.14-races,TRUE,raw,TL,61.88,35.669,,525944,,152,CPU limit ignored indirect call ignored inline assembly possible loss of soundness,c58bc364903aab3e0f143ea0940d1f6b914be71bc821bca2b70310f31f2f21f8
+cafe_ccic,ldv-linux-3.14-races,TRUE,cons,UNKNOWN,42.62,22.15,15.734,392136,,0,ignored indirect call ignored inline assembly possible loss of soundness,c58bc364903aab3e0f143ea0940d1f6b914be71bc821bca2b70310f31f2f21f8
+cafe_ccic,ldv-linux-3.14-races,TRUE,exact,UNKNOWN,21.62,8.903,0.303,298132,,0,[unsupported scalar type (struct pci_device_id)[2U] at lines 5872-5873] ignored inline assembly,c58bc364903aab3e0f143ea0940d1f6b914be71bc821bca2b70310f31f2f21f8
+cafe_ccic,ldv-linux-3.14-races,TRUE,cegar,UNKNOWN,18.05,6.884,0.321,286404,1,0,[unsupported scalar type (struct pci_device_id)[2U] at lines 5872-5873] ignored inline assembly,c58bc364903aab3e0f143ea0940d1f6b914be71bc821bca2b70310f31f2f21f8
+workstealqueue_mutex-2,pthread-complex,TRUE,cbmc,PTR,0.61,0.726,,18468,,6,pointer handling for concurrency is unsound,4ef1ebb9985ad6dadbe7cf99c72a7d7cbd507bc2d179a6afec5353fae325d63f
+workstealqueue_mutex-2,pthread-complex,TRUE,raw,UNKNOWN,15.78,7.289,1.05,211588,,0,possible loss of soundness,4ef1ebb9985ad6dadbe7cf99c72a7d7cbd507bc2d179a6afec5353fae325d63f
+workstealqueue_mutex-2,pthread-complex,TRUE,cons,UNKNOWN,11.92,5.228,0.674,218104,,0,possible loss of soundness,4ef1ebb9985ad6dadbe7cf99c72a7d7cbd507bc2d179a6afec5353fae325d63f
+workstealqueue_mutex-2,pthread-complex,TRUE,exact,UNKNOWN,9.61,4.537,0.272,183024,,0,[overlapping union memory at line 1804],4ef1ebb9985ad6dadbe7cf99c72a7d7cbd507bc2d179a6afec5353fae325d63f
+workstealqueue_mutex-2,pthread-complex,TRUE,cegar,UNKNOWN,8.93,4.009,0.283,184000,1,0,[overlapping union memory at line 1804],4ef1ebb9985ad6dadbe7cf99c72a7d7cbd507bc2d179a6afec5353fae325d63f
+guarded-write,restricted,TRUE,cbmc,TRUE,1.69,1.792,,44028,,0,,36083cefd893cbd4bfb82441fc4e8b26f3690ba4cbb72fc21652bc94d2c3edae
+guarded-write,restricted,TRUE,raw,TRUE,27.44,14.107,5.927,335084,,0,ignored indirect call ignored inline assembly possible loss of soundness,36083cefd893cbd4bfb82441fc4e8b26f3690ba4cbb72fc21652bc94d2c3edae
+guarded-write,restricted,TRUE,cons,TRUE,23.34,9.961,3.785,366876,,0,ignored indirect call ignored inline assembly possible loss of soundness,36083cefd893cbd4bfb82441fc4e8b26f3690ba4cbb72fc21652bc94d2c3edae
+guarded-write,restricted,TRUE,exact,TRUE,98.89,75.981,69.814,366800,,0,[] ignored inline assembly,36083cefd893cbd4bfb82441fc4e8b26f3690ba4cbb72fc21652bc94d2c3edae
+guarded-write,restricted,TRUE,cegar,TL,151.95,114.329,,690164,0,152,CPU limit ignored inline assembly,36083cefd893cbd4bfb82441fc4e8b26f3690ba4cbb72fc21652bc94d2c3edae
+guarded-read,restricted,TRUE,cbmc,TRUE,1.7,1.851,,43548,,0,,37b9515b853424a6aeb74a4a96860eb0b8211400045f8696ee5dc4f17438002b
+guarded-read,restricted,TRUE,raw,TRUE,21.78,11.304,4.039,350132,,0,ignored indirect call ignored inline assembly possible loss of soundness,37b9515b853424a6aeb74a4a96860eb0b8211400045f8696ee5dc4f17438002b
+guarded-read,restricted,TRUE,cons,TRUE,22.5,10.182,3.99,345880,,0,ignored indirect call ignored inline assembly possible loss of soundness,37b9515b853424a6aeb74a4a96860eb0b8211400045f8696ee5dc4f17438002b
+guarded-read,restricted,TRUE,exact,TRUE,86.77,64.373,59.437,358292,,0,[] ignored inline assembly,37b9515b853424a6aeb74a4a96860eb0b8211400045f8696ee5dc4f17438002b
+guarded-read,restricted,TRUE,cegar,TRUE,134.23,104.874,99.86,701132,5,0,[] ignored inline assembly,37b9515b853424a6aeb74a4a96860eb0b8211400045f8696ee5dc4f17438002b
+triangular-1,pthread,TRUE,cbmc,TRUE,23.94,24.76,,29340,,0,,b585114ab4aff9777d36c84f93f7abe0931f77338421f004296c8a8d328d3dfd
+triangular-1,pthread,TRUE,raw,FALSE,9.21,5.091,0.888,202776,,0,possible loss of soundness,b585114ab4aff9777d36c84f93f7abe0931f77338421f004296c8a8d328d3dfd
+triangular-1,pthread,TRUE,cons,UNKNOWN,14.55,8.231,2.08,209608,,0,possible loss of soundness,b585114ab4aff9777d36c84f93f7abe0931f77338421f004296c8a8d328d3dfd
+triangular-1,pthread,TRUE,exact,TL,60.54,54.175,,450396,,152,CPU limit,b585114ab4aff9777d36c84f93f7abe0931f77338421f004296c8a8d328d3dfd
+triangular-1,pthread,TRUE,cegar,TL,60.83,53.716,,459476,0,152,CPU limit,b585114ab4aff9777d36c84f93f7abe0931f77338421f004296c8a8d328d3dfd
+triangular-2,pthread,FALSE,cbmc,FALSE,4.95,5.025,,22864,,10,[reach_error.assertion.1] line 693 assertion 0: FAILURE,9ca4ad6de5ce46f9737c47ccc55c2628eaef135acf1b94c234f6d96d13f1ccb1
+triangular-2,pthread,FALSE,raw,FALSE,8.9,4.17,1.105,211684,,0,possible loss of soundness,9ca4ad6de5ce46f9737c47ccc55c2628eaef135acf1b94c234f6d96d13f1ccb1
+triangular-2,pthread,FALSE,cons,UNKNOWN,15.85,9.848,1.617,206592,,0,possible loss of soundness,9ca4ad6de5ce46f9737c47ccc55c2628eaef135acf1b94c234f6d96d13f1ccb1
+triangular-2,pthread,FALSE,exact,TL,60.46,55.159,,481948,,152,CPU limit,9ca4ad6de5ce46f9737c47ccc55c2628eaef135acf1b94c234f6d96d13f1ccb1
+triangular-2,pthread,FALSE,cegar,TL,60.82,53.881,,432932,0,152,CPU limit,9ca4ad6de5ce46f9737c47ccc55c2628eaef135acf1b94c234f6d96d13f1ccb1
+triangular-longer-1,pthread,TRUE,cbmc,TL,60.09,62.683,,73560,,152,CPU limit,1e30b67a045ce6921ac9aa6cdcebddb50c3d7d787a6b9dd7b66c9173f916fde4
+triangular-longer-1,pthread,TRUE,raw,FALSE,9.13,4.208,0.83,213136,,0,possible loss of soundness,1e30b67a045ce6921ac9aa6cdcebddb50c3d7d787a6b9dd7b66c9173f916fde4
+triangular-longer-1,pthread,TRUE,cons,UNKNOWN,15.33,8.413,2.049,210776,,0,possible loss of soundness,1e30b67a045ce6921ac9aa6cdcebddb50c3d7d787a6b9dd7b66c9173f916fde4
+triangular-longer-1,pthread,TRUE,exact,TL,60.57,53.36,,441052,,152,CPU limit,1e30b67a045ce6921ac9aa6cdcebddb50c3d7d787a6b9dd7b66c9173f916fde4
+triangular-longer-1,pthread,TRUE,cegar,TL,60.72,49.76,,441484,0,152,CPU limit,1e30b67a045ce6921ac9aa6cdcebddb50c3d7d787a6b9dd7b66c9173f916fde4
+triangular-longer-2,pthread,FALSE,cbmc,TL,60.2,62.71,,80568,,152,CPU limit,647bb9f2bc4e44b8324ce986a0773d034e56e6ec110a9fd5233f5c8c0dbbeb10
+triangular-longer-2,pthread,FALSE,raw,FALSE,9.26,4.171,1.012,226136,,0,possible loss of soundness,647bb9f2bc4e44b8324ce986a0773d034e56e6ec110a9fd5233f5c8c0dbbeb10
+triangular-longer-2,pthread,FALSE,cons,UNKNOWN,14.72,7.631,1.883,208544,,0,possible loss of soundness,647bb9f2bc4e44b8324ce986a0773d034e56e6ec110a9fd5233f5c8c0dbbeb10
+triangular-longer-2,pthread,FALSE,exact,TL,60.76,54.957,,439152,,152,CPU limit,647bb9f2bc4e44b8324ce986a0773d034e56e6ec110a9fd5233f5c8c0dbbeb10
+triangular-longer-2,pthread,FALSE,cegar,TL,60.7,49.731,,423496,0,152,CPU limit,647bb9f2bc4e44b8324ce986a0773d034e56e6ec110a9fd5233f5c8c0dbbeb10
+triangular-longest-1,pthread,TRUE,cbmc,TL,59.98,61.638,,171108,,152,CPU limit,81809963fcaff21fd6241cde97e522447f695a8b323a0a16c5a31b7f82b0f683
+triangular-longest-1,pthread,TRUE,raw,FALSE,8.66,3.863,0.746,212192,,0,possible loss of soundness,81809963fcaff21fd6241cde97e522447f695a8b323a0a16c5a31b7f82b0f683
+triangular-longest-1,pthread,TRUE,cons,UNKNOWN,15.37,12.072,3.101,214952,,0,possible loss of soundness,81809963fcaff21fd6241cde97e522447f695a8b323a0a16c5a31b7f82b0f683
+triangular-longest-1,pthread,TRUE,exact,TL,60.62,54.419,,421936,,152,CPU limit,81809963fcaff21fd6241cde97e522447f695a8b323a0a16c5a31b7f82b0f683
+triangular-longest-1,pthread,TRUE,cegar,TL,60.9,50.663,,421860,0,152,CPU limit,81809963fcaff21fd6241cde97e522447f695a8b323a0a16c5a31b7f82b0f683
+triangular-longest-2,pthread,FALSE,cbmc,TL,59.95,61.819,,132672,,152,CPU limit,874fb84f685baf0441a9bf8db1864605baa10908128545fe3028b9b499246108
+triangular-longest-2,pthread,FALSE,raw,FALSE,9.63,4.41,1.003,210816,,0,possible loss of soundness,874fb84f685baf0441a9bf8db1864605baa10908128545fe3028b9b499246108
+triangular-longest-2,pthread,FALSE,cons,UNKNOWN,15.13,9.009,1.642,223256,,0,possible loss of soundness,874fb84f685baf0441a9bf8db1864605baa10908128545fe3028b9b499246108
+triangular-longest-2,pthread,FALSE,exact,TL,60.9,52.188,,421052,,152,CPU limit,874fb84f685baf0441a9bf8db1864605baa10908128545fe3028b9b499246108
+triangular-longest-2,pthread,FALSE,cegar,TL,60.64,49.637,,437356,0,152,CPU limit,874fb84f685baf0441a9bf8db1864605baa10908128545fe3028b9b499246108
+race-1_1-join-static,static,TRUE,cbmc,TRUE,0.78,0.874,,20516,,0,,1cc0e30d72bcf6bc212b475675a3c71ec458d8cbf374901e51282bba60dc53ea
+race-1_1-join-static,static,TRUE,raw,TRUE,10.7,5.219,0.969,223268,,0,possible loss of soundness,1cc0e30d72bcf6bc212b475675a3c71ec458d8cbf374901e51282bba60dc53ea
+race-1_1-join-static,static,TRUE,cons,TRUE,16.43,11.284,2.756,238496,,0,possible loss of soundness,1cc0e30d72bcf6bc212b475675a3c71ec458d8cbf374901e51282bba60dc53ea
+race-1_1-join-static,static,TRUE,exact,TRUE,8.61,4.469,0.832,185836,,0,[],1cc0e30d72bcf6bc212b475675a3c71ec458d8cbf374901e51282bba60dc53ea
+race-1_1-join-static,static,TRUE,cegar,TRUE,10.07,4.25,1.307,225908,2,0,[],1cc0e30d72bcf6bc212b475675a3c71ec458d8cbf374901e51282bba60dc53ea
+race-1_2-join-static,static,FALSE,cbmc,FALSE,0.63,0.726,,20388,,10,[reach_error.assertion.1] line 1693 assertion 0: FAILURE,bc0f2bf2bcb4848db19decbc30ce38616ab765ad19981bc3ed049bab7d775d21
+race-1_2-join-static,static,FALSE,raw,FALSE,13.16,6.987,1.26,231144,,0,possible loss of soundness,bc0f2bf2bcb4848db19decbc30ce38616ab765ad19981bc3ed049bab7d775d21
+race-1_2-join-static,static,FALSE,cons,UNKNOWN,12.9,7.008,1.337,211240,,0,possible loss of soundness,bc0f2bf2bcb4848db19decbc30ce38616ab765ad19981bc3ed049bab7d775d21
+race-1_2-join-static,static,FALSE,exact,FALSE,10.41,7.421,0.987,185472,,0,[],bc0f2bf2bcb4848db19decbc30ce38616ab765ad19981bc3ed049bab7d775d21
+race-1_2-join-static,static,FALSE,cegar,FALSE,11.46,5.058,1.512,228304,2,0,[],bc0f2bf2bcb4848db19decbc30ce38616ab765ad19981bc3ed049bab7d775d21
+race-1_3-join-static,static,FALSE,cbmc,FALSE,0.63,0.774,,20628,,10,[reach_error.assertion.1] line 1693 assertion 0: FAILURE,f1ab1dd3fbceb610241bbb5b9f279d8bfcb2b00d7b627f1a8b65fdd3434a98e4
+race-1_3-join-static,static,FALSE,raw,FALSE,12.03,5.739,1.324,221336,,0,possible loss of soundness,f1ab1dd3fbceb610241bbb5b9f279d8bfcb2b00d7b627f1a8b65fdd3434a98e4
+race-1_3-join-static,static,FALSE,cons,UNKNOWN,12.94,9.554,2.728,226884,,0,possible loss of soundness,f1ab1dd3fbceb610241bbb5b9f279d8bfcb2b00d7b627f1a8b65fdd3434a98e4
+race-1_3-join-static,static,FALSE,exact,FALSE,9.97,6.541,1.512,191380,,0,[],f1ab1dd3fbceb610241bbb5b9f279d8bfcb2b00d7b627f1a8b65fdd3434a98e4
+race-1_3-join-static,static,FALSE,cegar,FALSE,10.85,4.608,1.611,231548,2,0,[],f1ab1dd3fbceb610241bbb5b9f279d8bfcb2b00d7b627f1a8b65fdd3434a98e4
+01b_inc-three,stress,TRUE,cbmc,TL,59.92,65.201,,147620,,152,CPU limit,c24fae91aa27c718a8cc026020c9a1f6f78e9a17fb81ba601a5732809e0e1f3a
+01b_inc-three,stress,TRUE,raw,FALSE,13.57,6.452,1.333,212240,,0,possible loss of soundness,c24fae91aa27c718a8cc026020c9a1f6f78e9a17fb81ba601a5732809e0e1f3a
+01b_inc-three,stress,TRUE,cons,UNKNOWN,9.47,5.13,1.057,207492,,0,possible loss of soundness,c24fae91aa27c718a8cc026020c9a1f6f78e9a17fb81ba601a5732809e0e1f3a
+01b_inc-three,stress,TRUE,exact,TRUE,34.09,31.777,24.61,239228,,0,[],c24fae91aa27c718a8cc026020c9a1f6f78e9a17fb81ba601a5732809e0e1f3a
+01b_inc-three,stress,TRUE,cegar,TRUE,31.39,19.454,16.732,293604,2,0,[],c24fae91aa27c718a8cc026020c9a1f6f78e9a17fb81ba601a5732809e0e1f3a
+03_incdec-three,stress,TRUE,cbmc,TL,60.35,65.357,,346184,,152,CPU limit,f041eb47ddfde7febd8152f4bbfb53c848c5e00521e7b93f21214cbec06ae00b
+03_incdec-three,stress,TRUE,raw,FALSE,14.92,7.143,2.942,215392,,0,possible loss of soundness,f041eb47ddfde7febd8152f4bbfb53c848c5e00521e7b93f21214cbec06ae00b
+03_incdec-three,stress,TRUE,cons,UNKNOWN,12.11,8.398,2.757,222856,,0,possible loss of soundness,f041eb47ddfde7febd8152f4bbfb53c848c5e00521e7b93f21214cbec06ae00b
+03_incdec-three,stress,TRUE,exact,TL,60.85,57.065,,536608,,152,CPU limit,f041eb47ddfde7febd8152f4bbfb53c848c5e00521e7b93f21214cbec06ae00b
+03_incdec-three,stress,TRUE,cegar,TL,60.89,44.576,,564436,0,152,CPU limit,f041eb47ddfde7febd8152f4bbfb53c848c5e00521e7b93f21214cbec06ae00b
+mutant-three,stress,FALSE,cbmc,TL,60.33,63.823,,380080,,152,CPU limit,f7944a02a1a9ad43e86900c4066bdc7d799b51126567db6b9520eba2dcefeae3
+mutant-three,stress,FALSE,raw,FALSE,8.96,4.166,0.791,208152,,0,possible loss of soundness,f7944a02a1a9ad43e86900c4066bdc7d799b51126567db6b9520eba2dcefeae3
+mutant-three,stress,FALSE,cons,UNKNOWN,9.99,5.078,1.069,227448,,0,possible loss of soundness,f7944a02a1a9ad43e86900c4066bdc7d799b51126567db6b9520eba2dcefeae3
+mutant-three,stress,FALSE,exact,FALSE,27.14,20.06,14.702,264196,,0,[],f7944a02a1a9ad43e86900c4066bdc7d799b51126567db6b9520eba2dcefeae3
+mutant-three,stress,FALSE,cegar,FALSE,28.34,17.564,14.799,340076,2,0,[],f7944a02a1a9ad43e86900c4066bdc7d799b51126567db6b9520eba2dcefeae3
+publication_safe,memory,TRUE,cbmc,PTR,0.29,0.37,,14924,,6,pointer handling for concurrency is unsound,d31c55ef47bd2b79c9fdf28a4b1b66f901a83d864f676a58da734f605ac11b81
+publication_safe,memory,TRUE,raw,FALSE,8.4,4.176,0.639,204024,,0,possible loss of soundness,d31c55ef47bd2b79c9fdf28a4b1b66f901a83d864f676a58da734f605ac11b81
+publication_safe,memory,TRUE,cons,UNKNOWN,8.28,4.729,0.773,207904,,0,possible loss of soundness,d31c55ef47bd2b79c9fdf28a4b1b66f901a83d864f676a58da734f605ac11b81
+publication_safe,memory,TRUE,exact,TRUE,9.43,9.906,0.821,171116,,0,[],d31c55ef47bd2b79c9fdf28a4b1b66f901a83d864f676a58da734f605ac11b81
+publication_safe,memory,TRUE,cegar,TRUE,9.36,6.375,1.402,207084,2,0,[],d31c55ef47bd2b79c9fdf28a4b1b66f901a83d864f676a58da734f605ac11b81
+publication_bug,memory,FALSE,cbmc,PTR,0.23,0.267,,15380,,6,pointer handling for concurrency is unsound,a98b22ea7519731426e7d5ea4408c1aeb81d612d3191db86dfda47d1bf584b88
+publication_bug,memory,FALSE,raw,FALSE,8.42,4.319,0.732,210824,,0,possible loss of soundness,a98b22ea7519731426e7d5ea4408c1aeb81d612d3191db86dfda47d1bf584b88
+publication_bug,memory,FALSE,cons,UNKNOWN,7.67,4.29,0.499,223160,,0,possible loss of soundness,a98b22ea7519731426e7d5ea4408c1aeb81d612d3191db86dfda47d1bf584b88
+publication_bug,memory,FALSE,exact,FALSE,9.2,7.502,0.634,177864,,0,[],a98b22ea7519731426e7d5ea4408c1aeb81d612d3191db86dfda47d1bf584b88
+publication_bug,memory,FALSE,cegar,FALSE,10.15,10.232,1.09,193680,2,0,[],a98b22ea7519731426e7d5ea4408c1aeb81d612d3191db86dfda47d1bf584b88
+two_targets_safe,memory,TRUE,cbmc,PTR,0.32,0.367,,15104,,6,pointer handling for concurrency is unsound,f3289b0abbd6bec94afe1eaca0b42f1bd2f062ddb7f66e9cd63d0a89a942e2ce
+two_targets_safe,memory,TRUE,raw,FALSE,7.23,3.92,0.546,218696,,0,possible loss of soundness,f3289b0abbd6bec94afe1eaca0b42f1bd2f062ddb7f66e9cd63d0a89a942e2ce
+two_targets_safe,memory,TRUE,cons,UNKNOWN,6.4,3.489,0.531,212140,,0,possible loss of soundness,f3289b0abbd6bec94afe1eaca0b42f1bd2f062ddb7f66e9cd63d0a89a942e2ce
+two_targets_safe,memory,TRUE,exact,TRUE,9.61,10.135,1.775,175972,,0,[],f3289b0abbd6bec94afe1eaca0b42f1bd2f062ddb7f66e9cd63d0a89a942e2ce
+two_targets_safe,memory,TRUE,cegar,TRUE,8.59,5.743,1.053,201124,2,0,[],f3289b0abbd6bec94afe1eaca0b42f1bd2f062ddb7f66e9cd63d0a89a942e2ce
+two_targets_bug,memory,FALSE,cbmc,PTR,0.36,0.471,,15176,,6,pointer handling for concurrency is unsound,1463638ee25d1085695a90ff64b52e2126c2256a548258ce5500d7701cd35775
+two_targets_bug,memory,FALSE,raw,FALSE,8.63,4.631,0.616,214972,,0,possible loss of soundness,1463638ee25d1085695a90ff64b52e2126c2256a548258ce5500d7701cd35775
+two_targets_bug,memory,FALSE,cons,UNKNOWN,6.23,3.472,0.484,198392,,0,possible loss of soundness,1463638ee25d1085695a90ff64b52e2126c2256a548258ce5500d7701cd35775
+two_targets_bug,memory,FALSE,exact,FALSE,10.08,7.857,0.884,178612,,0,[],1463638ee25d1085695a90ff64b52e2126c2256a548258ce5500d7701cd35775
+two_targets_bug,memory,FALSE,cegar,FALSE,7.96,4.665,1.355,215828,2,0,[],1463638ee25d1085695a90ff64b52e2126c2256a548258ce5500d7701cd35775
+field_safe,memory,TRUE,cbmc,TRUE,0.4,0.526,,14824,,0,,0324a250aae3e26c282c6af415b1a24cdb47563b9c6078d12bb81262dd9702ed
+field_safe,memory,TRUE,raw,TRUE,8.13,4.474,0.499,217628,,0,possible loss of soundness,0324a250aae3e26c282c6af415b1a24cdb47563b9c6078d12bb81262dd9702ed
+field_safe,memory,TRUE,cons,TRUE,7.43,4.082,0.534,202680,,0,possible loss of soundness,0324a250aae3e26c282c6af415b1a24cdb47563b9c6078d12bb81262dd9702ed
+field_safe,memory,TRUE,exact,TRUE,8.04,5.933,0.528,178376,,0,[],0324a250aae3e26c282c6af415b1a24cdb47563b9c6078d12bb81262dd9702ed
+field_safe,memory,TRUE,cegar,TRUE,8.12,3.703,0.458,198668,2,0,[],0324a250aae3e26c282c6af415b1a24cdb47563b9c6078d12bb81262dd9702ed
+field_bug,memory,FALSE,cbmc,FALSE,0.35,0.423,,14844,,10,[reach_error.assertion.1] line 687 assertion 0: FAILURE,9492be13ff8c6217c87db53237176f7e54c89cbd7c0e9841e0664a9c182fd37c
+field_bug,memory,FALSE,raw,FALSE,7.74,4.601,0.707,205692,,0,possible loss of soundness,9492be13ff8c6217c87db53237176f7e54c89cbd7c0e9841e0664a9c182fd37c
+field_bug,memory,FALSE,cons,UNKNOWN,7.93,7.08,1.094,214032,,0,possible loss of soundness,9492be13ff8c6217c87db53237176f7e54c89cbd7c0e9841e0664a9c182fd37c
+field_bug,memory,FALSE,exact,FALSE,8.7,6.549,0.534,177116,,0,[],9492be13ff8c6217c87db53237176f7e54c89cbd7c0e9841e0664a9c182fd37c
+field_bug,memory,FALSE,cegar,FALSE,6.81,3.101,0.445,198464,2,0,[],9492be13ff8c6217c87db53237176f7e54c89cbd7c0e9841e0664a9c182fd37c
+stale_alias_safe,memory,TRUE,cbmc,TRUE,0.25,0.32,,14640,,0,,5390fd956442f6d1aa2a58ba574cec6ce4b0566b7e922c8212d3ab64eb353273
+stale_alias_safe,memory,TRUE,raw,FALSE,8.11,4.69,0.818,204616,,0,possible loss of soundness,5390fd956442f6d1aa2a58ba574cec6ce4b0566b7e922c8212d3ab64eb353273
+stale_alias_safe,memory,TRUE,cons,UNKNOWN,7.37,9.737,1.221,208668,,0,possible loss of soundness,5390fd956442f6d1aa2a58ba574cec6ce4b0566b7e922c8212d3ab64eb353273
+stale_alias_safe,memory,TRUE,exact,TRUE,7.52,4.831,0.512,176408,,0,[],5390fd956442f6d1aa2a58ba574cec6ce4b0566b7e922c8212d3ab64eb353273
+stale_alias_safe,memory,TRUE,cegar,TRUE,8.43,5.575,1.075,203948,2,0,[],5390fd956442f6d1aa2a58ba574cec6ce4b0566b7e922c8212d3ab64eb353273
+target_guard_correlation,memory,TRUE,cbmc,PTR,0.23,0.27,,15136,,6,pointer handling for concurrency is unsound,bad158e07742c8d9298f251e83e1202f2d9356f0253f896db53502f955f199ce
+target_guard_correlation,memory,TRUE,raw,FALSE,9.47,5.464,0.736,211776,,0,possible loss of soundness,bad158e07742c8d9298f251e83e1202f2d9356f0253f896db53502f955f199ce
+target_guard_correlation,memory,TRUE,cons,UNKNOWN,7.25,6.0,0.766,212748,,0,possible loss of soundness,bad158e07742c8d9298f251e83e1202f2d9356f0253f896db53502f955f199ce
+target_guard_correlation,memory,TRUE,exact,TRUE,8.72,5.718,0.846,174988,,0,[],bad158e07742c8d9298f251e83e1202f2d9356f0253f896db53502f955f199ce
+target_guard_correlation,memory,TRUE,cegar,TRUE,8.98,7.611,1.821,199940,2,0,[],bad158e07742c8d9298f251e83e1202f2d9356f0253f896db53502f955f199ce
+atomic_alias,memory,TRUE,cbmc,TRUE,0.2,0.267,,14704,,0,,a849c43040e444534d845ba017a670615637189ea74bb6f3c76aea2325b951f6
+atomic_alias,memory,TRUE,raw,FALSE,8.32,4.429,0.858,218788,,0,possible loss of soundness,a849c43040e444534d845ba017a670615637189ea74bb6f3c76aea2325b951f6
+atomic_alias,memory,TRUE,cons,UNKNOWN,7.16,4.831,0.596,208536,,0,possible loss of soundness,a849c43040e444534d845ba017a670615637189ea74bb6f3c76aea2325b951f6
+atomic_alias,memory,TRUE,exact,TRUE,7.48,4.353,0.354,174144,,0,[],a849c43040e444534d845ba017a670615637189ea74bb6f3c76aea2325b951f6
+atomic_alias,memory,TRUE,cegar,TRUE,7.69,7.131,1.119,193644,2,0,[],a849c43040e444534d845ba017a670615637189ea74bb6f3c76aea2325b951f6
+argument_safe,memory,TRUE,cbmc,TRUE,0.27,0.326,,15204,,0,,2f9ecbe3f96e74bbdcfcabe817f9ea1e8ff774a7906deb06365b99bad9ebcf5c
+argument_safe,memory,TRUE,raw,FALSE,9.26,5.295,1.141,211992,,0,possible loss of soundness,2f9ecbe3f96e74bbdcfcabe817f9ea1e8ff774a7906deb06365b99bad9ebcf5c
+argument_safe,memory,TRUE,cons,UNKNOWN,8.22,4.527,0.971,209836,,0,possible loss of soundness,2f9ecbe3f96e74bbdcfcabe817f9ea1e8ff774a7906deb06365b99bad9ebcf5c
+argument_safe,memory,TRUE,exact,TRUE,8.49,6.253,1.006,181704,,0,[],2f9ecbe3f96e74bbdcfcabe817f9ea1e8ff774a7906deb06365b99bad9ebcf5c
+argument_safe,memory,TRUE,cegar,TRUE,10.07,6.479,1.661,206956,3,0,[],2f9ecbe3f96e74bbdcfcabe817f9ea1e8ff774a7906deb06365b99bad9ebcf5c
+argument_bug,memory,FALSE,cbmc,FALSE,0.38,0.47,,15052,,10,[reach_error.assertion.1] line 687 assertion 0: FAILURE,0b61bfdf3d90d9b3b97746e197d893cde0f91f978e84fb76d4db7cbee7cbfac4
+argument_bug,memory,FALSE,raw,FALSE,9.2,5.179,0.978,209584,,0,possible loss of soundness,0b61bfdf3d90d9b3b97746e197d893cde0f91f978e84fb76d4db7cbee7cbfac4
+argument_bug,memory,FALSE,cons,UNKNOWN,7.85,4.222,0.862,227220,,0,possible loss of soundness,0b61bfdf3d90d9b3b97746e197d893cde0f91f978e84fb76d4db7cbee7cbfac4
+argument_bug,memory,FALSE,exact,FALSE,8.26,7.584,0.882,187288,,0,[],0b61bfdf3d90d9b3b97746e197d893cde0f91f978e84fb76d4db7cbee7cbfac4
+argument_bug,memory,FALSE,cegar,FALSE,10.34,6.191,2.599,224740,2,0,[spurious error paths pending batch refinement],0b61bfdf3d90d9b3b97746e197d893cde0f91f978e84fb76d4db7cbee7cbfac4

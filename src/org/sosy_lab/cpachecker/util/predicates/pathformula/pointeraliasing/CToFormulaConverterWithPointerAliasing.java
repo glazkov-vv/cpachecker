@@ -159,7 +159,7 @@ public class CToFormulaConverterWithPointerAliasing extends CtoFormulaConverter 
       // create BnB regions here
       // get referenced fields and addressed fields from variable classification
       // use aliasingTypeHandler to simplify types
-      regionMgr = buildBnBMemoryRegions();
+      regionMgr = buildBnBMemoryRegions(variableClassification, typeHandler);
     } else {
       // if !useMemoryRegions then create default regions - all in one for each type
       regionMgr = new DefaultRegionManager(pTypeHandler);
@@ -173,7 +173,9 @@ public class CToFormulaConverterWithPointerAliasing extends CtoFormulaConverter 
     nullPointer = fmgr.makeNumber(voidPointerFormulaType, 0);
   }
 
-  private MemoryRegionManager buildBnBMemoryRegions() {
+  static BnBRegionManager buildBnBMemoryRegions(
+      Optional<VariableClassification> variableClassification,
+      TypeHandlerWithPointerAliasing typeHandler) {
     if (!variableClassification.isPresent()) {
       return new BnBRegionManager(variableClassification, ImmutableListMultimap.of(), typeHandler);
     }

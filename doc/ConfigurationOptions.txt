@@ -188,6 +188,7 @@ analysis.algorithm.BMC = false
 # use CEGAR algorithm for lazy counter-example guided analysis
 # You need to specify a refiner with the cegar.refiner option.
 # Currently all refiner require the use of the ARGCPA.
+# Use CEGAR with symbolic predicate abstraction
 analysis.algorithm.CEGAR = false
 
 # use dual approximated reachability model checking algorithm, works only
@@ -257,6 +258,10 @@ analysis.algorithm.proofCheckWithARGCMCStrategy = false
 # do analysis and then check if reached set fulfills property specified by
 # ConfigurableProgramAnalysisWithPropertyChecker
 analysis.algorithm.propertyCheck = false
+
+# Bounded exact thread-modular symbolic execution with effect closure
+# Enable the symbolic thread effect fixed point
+analysis.algorithm.symbolicThread = false
 
 # Use termination algorithm to prove (non-)termination. This needs the
 # TerminationCPA as root CPA and an automaton CPA with
@@ -413,6 +418,7 @@ analysis.testGoalConverter = no default value
 
 # Replace thread creation operations with a special function callsso, any
 # analysis can go through the function
+# SymbolicThreadCPA requires original pthread call edges
 analysis.threadOperationsTransform = false
 
 # Patterns for detecting block starts (ldv_ like functions)
@@ -1834,6 +1840,13 @@ cpa.defuse.merge = "sep"
 # Which strategy to use for forced coverings (empty for none)
 cpa.forcedCovering = no default value
 
+# Use PredicateCPA-style input-variable predicate relevance (may weaken
+# precision)
+cpa.formulaAbstraction.filterIrrelevantPredicates = false
+
+# Reuse inputs already expressible in the chosen Boolean predicate vocabulary
+cpa.formulaAbstraction.reuseRepresentableInputs = false
+
 # When an invalid function pointer is called, do not assume all functions as
 # possible targets and instead call no function.
 cpa.functionpointer.ignoreInvalidFunctionPointerCalls = false
@@ -2330,12 +2343,14 @@ cpa.predicate.enableMemoryAssignmentFunctions = false
 # Enable to share the information via serialization storage.
 cpa.predicate.enableSharedInformation = false
 
+# SymbolicThreadCPA requires exact bitvector data
 # Theory to use as backend for bitvectors. If different from BITVECTOR, the
 # specified theory is used to approximate bitvectors. This can be used for
 # solvers that do not support bitvectors, or for increased performance. If
 # UNSUPPORTED, solvers can be used that support none of the possible
 # alternatives, but CPAchecker will crash if bitvectors are required by the
 # analysis.
+cpa.predicate.encodeBitvectorAs = "BITVECTOR"
 cpa.predicate.encodeBitvectorAs = BITVECTOR
   enum:     [UNSUPPORTED, INTEGER, RATIONAL, BITVECTOR, FLOAT]
 
@@ -2348,12 +2363,14 @@ cpa.predicate.encodeBitvectorAs = BITVECTOR
 cpa.predicate.encodeFloatAs = FLOAT
   enum:     [UNSUPPORTED, INTEGER, RATIONAL, BITVECTOR, FLOAT]
 
+# SymbolicThreadCPA requires integer event clocks
 # Theory to use as backend for integers. If different from INTEGER, the
 # specified theory is used to approximate integers. This can be used for
 # solvers that do not support integers, or for increased performance. If
 # UNSUPPORTED, solvers can be used that support none of the possible
 # alternatives, but CPAchecker will crash if integers are required by the
 # analysis.
+cpa.predicate.encodeIntegerAs = "INTEGER"
 cpa.predicate.encodeIntegerAs = INTEGER
   enum:     [UNSUPPORTED, INTEGER, RATIONAL, BITVECTOR, FLOAT]
 
@@ -3481,6 +3498,112 @@ cpa.statistics.metric.structVariablesCount = true
 
 # target file to hold the statistics
 cpa.statistics.statisticsCPAFile = no default value
+
+# Omit unobservable ordinary write sources and projections at empty site
+# precision
+# Omit unobservable write sources when all ordinary reads consume TOP memory
+cpa.symbolicThread.abstractUnobservedSources = false
+
+# Abstract untracked ordinary reads to TOP memory; refine sources on
+# candidate errors
+cpa.symbolicThread.abstractUntrackedReads = false
+
+# Restart after this many rejected candidates with precision growth (0 =
+# unlimited)
+cpa.symbolicThread.batchSize = 0
+
+# Use BnB regions, symbolic addresses and event-versioned UF memory
+cpa.symbolicThread.bnbHeap = false
+
+# Project value constraints every N completed local CFA steps in block mode
+cpa.symbolicThread.coarseBlockSize = 1
+
+# Collapse source-free histories and optionally refine entire causal paths
+cpa.symbolicThread.coarsePrecision = OFF
+  enum:     [OFF, FRONTIER, CAUSAL, BATCH]
+
+# Prototype: combine same-skeleton successor histories exactly
+cpa.symbolicThread.combineAlternatives = false
+
+# Preserve forgotten data from exact UNSAT error paths
+cpa.symbolicThread.constraintPrecision = OFF
+  enum:     [OFF, CORE, MINIMAL, INTERPOLATE]
+
+# Maximum events per composed history; exhaustion yields UNKNOWN
+cpa.symbolicThread.maxEvents = 512
+
+# Maximum distinct local states; exhaustion yields UNKNOWN
+cpa.symbolicThread.maxStates = 20000
+
+# Maximum CFA steps per thread; exhaustion yields UNKNOWN
+cpa.symbolicThread.maxSteps = 128
+
+# Maximum actors per composed history; exhaustion yields UNKNOWN
+cpa.symbolicThread.maxThreads = 8
+
+# Join matching RUN histories after mutex acquisition
+cpa.symbolicThread.mergeAfterLock = false
+
+# Join matching public write histories at projection
+cpa.symbolicThread.mergePublications = false
+
+# Keep the local value block schedule after site refinement in BATCH mode
+cpa.symbolicThread.persistentBlocks = false
+
+# Boolean predicate combinations or Cartesian implied literals
+cpa.symbolicThread.predicates.abstraction = BOOLEAN
+  enum:     [PROJECT, CARTESIAN, BOOLEAN]
+
+# Refine reusable current-value predicates before occurrence-specific write
+# predicates
+cpa.symbolicThread.predicates.currentFirstRefinement = false
+
+# Maximum refinement rounds preferring current-value predicates before full
+# vocabulary
+cpa.symbolicThread.predicates.currentFirstRounds = 2
+
+# Use alpha-invariant implication coverage at communication-free cuts
+cpa.symbolicThread.predicates.localCoverage = false
+
+# Place predicates at their origin or compatible cuts on the rejected causal
+# path
+cpa.symbolicThread.predicates.propagation = ORIGIN
+  enum:     [ORIGIN, CAUSAL]
+
+# Control context for learned value predicates
+cpa.symbolicThread.predicates.scope = GLOBAL
+  enum:     [GLOBAL, FUNCTION, LOCATION]
+
+# Reuse persistent constraint sets and encode only history deltas
+cpa.symbolicThread.reuseConstraints = true
+
+# Deliver only new effects to subscribed edge continuations
+cpa.symbolicThread.reuseEffects = true
+
+# Reuse unchanged symbolic states between CEGAR iterations
+cpa.symbolicThread.reuseRefinedStates = true
+
+# Reuse a persistent solver context for feasibility checks
+cpa.symbolicThread.reuseSolver = true
+
+# Cache assumption UNSAT cores (disabled for SMTInterpol's legacy API)
+cpa.symbolicThread.reuseUnsatCores = true
+
+# Prototype typed shared objects and pre-thread allocations
+cpa.symbolicThread.sharedMemory = false
+
+# Reset the persistent solver after this many asserted constraints
+cpa.symbolicThread.solverResetAfter = 50000
+
+# Use explicit pending accesses and ThreadModularCPA projections
+cpa.symbolicThread.threadModularEffects = false
+
+# Reuse common constraint prefixes with push/pop for joint SMT feasibility
+cpa.symbolicThread.usePrefixSolver = false
+
+# Activate write sources on deferred reads in rejected traces
+cpa.symbolicThread.writeCatalogue = FULL
+  enum:     [FULL, REGION, CELL]
 
 # Which refinement algorithm to use? (give class name, required for
 # termination algorithm with CEGAR) If the package name starts with
@@ -4931,6 +5054,7 @@ solver.enableLoggingInSolver = false
 solver.interpolationSolver = no default value
   enum:     [MATHSAT5, SMTINTERPOL, Z3, PRINCESS, BOOLECTOR, CVC4, CVC5, YICES2]
 
+# Solver backend used by the symbolic thread analysis
 # Which SMT solver to use.
 solver.solver = MATHSAT5
   enum:     [MATHSAT5, SMTINTERPOL, Z3, PRINCESS, BOOLECTOR, CVC4, CVC5, YICES2]

@@ -33,6 +33,14 @@ public interface Refiner {
    */
   boolean performRefinement(ReachedSet pReached) throws CPAException, InterruptedException;
 
+  /**
+   * For analyses that validate candidates during exploration, including side conditions that
+   * never become target states. A real target has already been validated in such an analysis.
+   */
+  interface WithPendingRefinement extends Refiner {
+    boolean hasPendingRefinement();
+  }
+
   interface Factory {
     Refiner create(
         ConfigurableProgramAnalysis cpa, LogManager pLogger, ShutdownNotifier pShutdownNotifier)
